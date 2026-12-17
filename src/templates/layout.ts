@@ -222,7 +222,11 @@ export function layout(title: string, content: string, options: LayoutOptions = 
   <script>
     // Update tour badge count
     function updateTourBadge() {
-      const tour = JSON.parse(localStorage.getItem('brewery_tour') || '[]');
+      let tour;
+      try {
+        tour = JSON.parse(localStorage.getItem('brewery_tour') || '[]');
+      } catch { return; } // The page still works when storage is blocked.
+      if (!Array.isArray(tour)) return;
       const badge = document.getElementById('tour-badge');
       if (badge) {
         badge.textContent = tour.length;
@@ -413,6 +417,7 @@ function footer(branding: Branding): string {
             <li><a href="/breweries">Breweries</a></li>
             <li><a href="/regions">Regions</a></li>
             <li><a href="/trails">Trails</a></li>${availableRoads().length ? '\n            <li><a href="/roads">Road trips</a></li>' : ''}
+            <li><a href="/glass-game">Match the glass</a></li>
             <li><a href="/about">About</a></li>
             <li><a href="/privacy">Privacy policy</a></li>
           </ul>

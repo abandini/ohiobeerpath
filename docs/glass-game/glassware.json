@@ -1,0 +1,1568 @@
+[
+  {
+    "id": "shaker",
+    "name": "Shaker pint",
+    "otherNames": [
+      "Sleeve pint"
+    ],
+    "origin": "US bar tradition",
+    "shape": "The straight sides spread slightly from a small base to a broad mouth.",
+    "typicalCapacity": "16 US fl oz nominal, smaller 14 oz examples exist",
+    "rightStyles": [
+      "American lager",
+      "Amber ale"
+    ],
+    "wrongStyles": [
+      "Kölsch"
+    ],
+    "wrongMatchContext": "Cologne pub service in a straight 200 mL glass",
+    "wrongMatchSourceId": "stange",
+    "reason": "The simple, stackable shape makes it a handy choice for a busy bar.",
+    "difficulty": 1,
+    "confidence": "medium",
+    "contested": true,
+    "prototypeStyle": null,
+    "sources": [
+      {
+        "url": "https://allaboutbeer.com/article/the-glass/",
+        "quote": "16-ounce shaker pint, also called the sleeve pint glass",
+        "publisher": "All About Beer"
+      },
+      {
+        "url": "https://www.gloucestershire.camra.org.uk/WP25/Tippler/The_Tippler_Spring_25.pdf#page=56",
+        "quote": "Simple, durable, and easy to stack",
+        "publisher": "Gloucestershire CAMRA / The Tippler"
+      },
+      {
+        "url": "https://static1.squarespace.com/static/59283b71ebbd1a6e1e09d825/t/5bd4e68953450ad68f23e250/1540679307477/bevspot-glassware-guides-beer-2018-trade-shows-preview%2B%281%29.pdf#page=6",
+        "quote": "amber ale, pale ale, American lager",
+        "publisher": "BevSpot"
+      },
+      {
+        "url": "https://restaurantequipment.com/products/1639ht-libbey-16-oz-basics-mixing-glass",
+        "quote": "Classic conical shape",
+        "publisher": "Cresco Resco"
+      },
+      {
+        "url": "https://allaboutbeer.com/article/from-skull-cup-to-pint-glass/",
+        "quote": "14-ounce “shaker” glass",
+        "publisher": "All About Beer"
+      },
+      {
+        "url": "https://allaboutbeer.com/article/the-glass/",
+        "quote": "a terrible glass for beer",
+        "publisher": "All About Beer"
+      },
+      {
+        "url": "https://www.wineenthusiast.com/culture/beer/beer-glasses-guide/",
+        "quote": "best for mixing drinks",
+        "publisher": "Wine Enthusiast"
+      },
+      {
+        "url": "https://vinepair.com/articles/best-glassware-for-draft-beer/?recirc=true",
+        "quote": "an old-school shaker pint or some mug was OK",
+        "publisher": "VinePair"
+      },
+      {
+        "url": "https://static1.squarespace.com/static/59283b71ebbd1a6e1e09d825/t/5bd4e68953450ad68f23e250/1540679307477/bevspot-glassware-guides-beer-2018-trade-shows-preview%2B%281%29.pdf#page=6",
+        "quote": "staple of the American bar scene",
+        "publisher": "BevSpot"
+      }
+    ]
+  },
+  {
+    "id": "nonic",
+    "name": "Nonic pint",
+    "otherNames": [
+      "Nonik"
+    ],
+    "origin": "United States, later English pub use",
+    "shape": "A gently tapered pint has a raised band just below the lip.",
+    "typicalCapacity": "1 imperial pint",
+    "rightStyles": [
+      "English bitter",
+      "English mild",
+      "Irish red ale"
+    ],
+    "wrongStyles": [
+      "Hefeweizen"
+    ],
+    "wrongMatchContext": "Bavarian vase service with room for 500 mL plus foam",
+    "wrongMatchSourceId": "weizen",
+    "reason": "The bump helps keep the rim from chipping when the bartender picks up several pints.",
+    "difficulty": 1,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": "English bitter",
+    "sources": [
+      {
+        "url": "https://zythophile.wordpress.com/2015/03/28/more-notes-towards-a-history-of-the-beer-mug/",
+        "quote": "Nonik tumbler, a slightly conical beaker with a bulge",
+        "publisher": "Martyn Cornell / Zythophile"
+      },
+      {
+        "url": "https://zythophile.wordpress.com/2015/03/28/more-notes-towards-a-history-of-the-beer-mug/",
+        "quote": "under the slightly altered name “Nonic”",
+        "publisher": "Martyn Cornell / Zythophile"
+      },
+      {
+        "url": "https://www.gloucestershire.camra.org.uk/WP25/Tippler/The_Tippler_Spring_25.pdf#page=56",
+        "quote": "bulge near the top",
+        "publisher": "Gloucestershire CAMRA / The Tippler"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/english-style-bitter",
+        "quote": "English-Style Bitter",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/english-style-bitter",
+        "quote": "Nonic Pint",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/english-style-dark-mild",
+        "quote": "English-Style Mild",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/english-style-dark-mild",
+        "quote": "Nonic Pint",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://patents.google.com/patent/US1107700A/en",
+        "quote": "rim is protected against chipping",
+        "publisher": "US Patent 1,107,700 / Google Patents"
+      },
+      {
+        "url": "https://www.casketbeer.com/home/2020/6/1/an-incomplete-history-of-the-nonik-glass",
+        "quote": "it was created in the United States",
+        "publisher": "Casket Beer"
+      },
+      {
+        "url": "https://www.casketbeer.com/home/2020/6/1/an-incomplete-history-of-the-nonik-glass",
+        "quote": "sold in England as a glass for beer",
+        "publisher": "Casket Beer"
+      },
+      {
+        "url": "https://law.justia.com/cases/federal/appellate-courts/F2/63/469/1480475/",
+        "quote": "shallow bulge arranged below the rim",
+        "publisher": "US Court of Appeals, Seventh Circuit / Justia"
+      },
+      {
+        "url": "https://www.cicerone.org/sites/default/files/resources/Beer_and_Food_English.pdf#page=10",
+        "quote": "“Nonick” Imperial Pint",
+        "publisher": "Brewers Association (hosted by Cicerone)"
+      },
+      {
+        "url": "https://patents.google.com/patent/US1107700A/en",
+        "quote": "collected in the hand",
+        "publisher": "US Patent 1,107,700 / Google Patents"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/irish-style-red",
+        "quote": "Irish-Style Red Beer",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/irish-style-red",
+        "quote": "Nonic Pint",
+        "publisher": "Brewers Association / CraftBeer.com"
+      }
+    ]
+  },
+  {
+    "id": "tulip-pint",
+    "name": "Tulip pint",
+    "otherNames": [
+      "British tulip pint",
+      "Irish tulip"
+    ],
+    "origin": "British and Irish pub service",
+    "shape": "The sides of this pub pint bow out in the middle and narrow again at the rim.",
+    "typicalCapacity": "1 imperial pint",
+    "rightStyles": [
+      "Irish dry stout",
+      "English bitter"
+    ],
+    "wrongStyles": [
+      "Belgian strong amber ale (Kwak Amber)"
+    ],
+    "wrongMatchContext": "The brewery’s signature serve in a wooden stand",
+    "wrongMatchSourceId": "kwak",
+    "reason": "The inward curve helps hold that creamy cap on a pint of stout.",
+    "difficulty": 2,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": null,
+    "sources": [
+      {
+        "url": "https://www.themaltmiller.co.uk/blog/types-of-beer-glasses-guide/",
+        "quote": "British tulip pint glass",
+        "publisher": "The Malt Miller"
+      },
+      {
+        "url": "https://www.themaltmiller.co.uk/blog/types-of-beer-glasses-guide/",
+        "quote": "Irish dry stout, English bitter",
+        "publisher": "The Malt Miller"
+      },
+      {
+        "url": "https://guinnesswebstore.com/products/guinness-vintage-gold-harp-pint-glass",
+        "quote": "curved, barrel-like body and narrow rim promote a creamy head",
+        "publisher": "Guinness Webstore"
+      },
+      {
+        "url": "https://guinnesswebstore.com/products/guinness-vintage-gold-harp-pint-glass",
+        "quote": "20oz tulip pint",
+        "publisher": "Guinness Webstore"
+      },
+      {
+        "url": "https://www.cicerone.org/sites/default/files/resources/Beer_and_Food_English.pdf#page=10",
+        "quote": "Irish Imperial Pint",
+        "publisher": "Brewers Association (hosted by Cicerone)"
+      },
+      {
+        "url": "https://beerfoodtravel.blogspot.com/2023/03/100-years-of-irish-brewing-in-50_8.html?showComment=1678332563775",
+        "quote": "Irish Tulip",
+        "publisher": "Irish Beer History"
+      },
+      {
+        "url": "https://www.guinness-storehouse.com/en/whats-hoppening/how-to-pour-the-most-beautiful-pint-of-guinness",
+        "quote": "Guinness glass",
+        "publisher": "Guinness Storehouse"
+      },
+      {
+        "url": "https://www.guinness-storehouse.com/en/whats-hoppening/how-to-pour-the-most-beautiful-pint-of-guinness",
+        "quote": "tulip glass",
+        "publisher": "Guinness Storehouse"
+      }
+    ]
+  },
+  {
+    "id": "dimple",
+    "name": "Dimple mug",
+    "otherNames": [
+      "Dimpled beer mug"
+    ],
+    "origin": "England",
+    "shape": "This barrel-shaped glass has a handle and rows of hollows around the sides.",
+    "typicalCapacity": "1 imperial pint or ½ pint",
+    "rightStyles": [
+      "Ordinary bitter",
+      "Best bitter"
+    ],
+    "wrongStyles": [
+      "Belgian strong amber ale (Kwak Amber)"
+    ],
+    "wrongMatchContext": "The brewery’s signature serve in a wooden stand",
+    "wrongMatchSourceId": "kwak",
+    "reason": "Hold an amber bitter up to the light and each dimple catches a different glint.",
+    "difficulty": 2,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": null,
+    "sources": [
+      {
+        "url": "https://zythophile.wordpress.com/2015/03/28/more-notes-towards-a-history-of-the-beer-mug/",
+        "quote": "barrel-shaped with indentations, a handle",
+        "publisher": "Martyn Cornell / Zythophile"
+      },
+      {
+        "url": "https://midchilterns.camra.org.uk/wp-content/uploads/2025/09/Tapler-Autumn-2025-Published.pdf#page=41",
+        "quote": "Ravenhead Glassworks in St. Helens, Lancashire",
+        "publisher": "Mid Chilterns CAMRA / The Chiltern Tapler"
+      },
+      {
+        "url": "https://midchilterns.camra.org.uk/wp-content/uploads/2025/09/Tapler-Autumn-2025-Published.pdf#page=41",
+        "quote": "pint and half pint measures",
+        "publisher": "Mid Chilterns CAMRA / The Chiltern Tapler"
+      },
+      {
+        "url": "https://midchilterns.camra.org.uk/wp-content/uploads/2025/09/Tapler-Autumn-2025-Published.pdf#page=41",
+        "quote": "amber English bitter styles",
+        "publisher": "Mid Chilterns CAMRA / The Chiltern Tapler"
+      },
+      {
+        "url": "https://midchilterns.camra.org.uk/wp-content/uploads/2025/09/Tapler-Autumn-2025-Published.pdf#page=41",
+        "quote": "reflected and refracted light",
+        "publisher": "Mid Chilterns CAMRA / The Chiltern Tapler"
+      },
+      {
+        "url": "https://www.bjcp.org/style/2015/11/british-bitter/",
+        "quote": "Ordinary Bitter",
+        "publisher": "BJCP"
+      },
+      {
+        "url": "https://www.bjcp.org/style/2015/11/british-bitter/",
+        "quote": "Best Bitter",
+        "publisher": "BJCP"
+      },
+      {
+        "url": "https://zythophile.wordpress.com/2015/03/28/more-notes-towards-a-history-of-the-beer-mug/",
+        "quote": "dimpled beer mug",
+        "publisher": "Martyn Cornell / Zythophile"
+      },
+      {
+        "url": "https://allaboutbeer.com/article/from-skull-cup-to-pint-glass/",
+        "quote": "England and a pint suddenly becomes 20 Imperial ounces",
+        "publisher": "All About Beer"
+      }
+    ]
+  },
+  {
+    "id": "mass",
+    "name": "Maßkrug",
+    "otherNames": [
+      "Maß",
+      "Glass stein",
+      "Seidel (broader mug family)"
+    ],
+    "origin": "Bavarian Oktoberfest service",
+    "shape": "A big glass mug has a thick handle and dimples in the sides.",
+    "typicalCapacity": "1 L of beer plus foam space",
+    "rightStyles": [
+      "Festbier",
+      "Märzen",
+      "Helles"
+    ],
+    "wrongStyles": [
+      "American barleywine"
+    ],
+    "wrongMatchContext": "The CraftBeer.com recommendation for American barleywine",
+    "wrongMatchSourceId": "snifter",
+    "reason": "The extra space above the litre line gives festival lager room for a proper head.",
+    "difficulty": 1,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": "Festbier",
+    "sources": [
+      {
+        "url": "https://www.wineenthusiast.com/culture/beer/beer-glasses-guide/",
+        "quote": "thick-handled, dimpled mug",
+        "publisher": "Wine Enthusiast"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/your-essential-guide-to-lager-drinkware",
+        "quote": "extra space is meant for a proper amount of foam",
+        "publisher": "Craft Beer & Brewing"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/your-essential-guide-to-lager-drinkware",
+        "quote": "helles, märzen, festbier",
+        "publisher": "Craft Beer & Brewing"
+      },
+      {
+        "url": "https://www.bayerischekueche.de/wp-content/uploads/2017/07/4_Schulungsunterlagen-Ausgezeichnete-Bierkultur.pdf#page=22",
+        "quote": "Becher, Seidel, Maßkrug",
+        "publisher": "Ausgezeichnete Bierkultur / Bayerische Küche"
+      },
+      {
+        "url": "https://www.paulaner-shop.de/en/detail/0192bf41f79b71ee8fcee6b5e43efdea",
+        "quote": "original Oktoberfest “Maßkrug” litre glass",
+        "publisher": "Paulaner"
+      },
+      {
+        "url": "https://www.cicerone.org/sites/default/files/resources/Beer_and_Food_English.pdf#page=10",
+        "quote": "Handled Glass Stein",
+        "publisher": "Brewers Association (hosted by Cicerone)"
+      },
+      {
+        "url": "https://hibernianbrewingschool.ie/beer-glassware-the-correct-glass-for-your-beer/",
+        "quote": "Seidel is a German mug",
+        "publisher": "Hibernian Brewing School"
+      },
+      {
+        "url": "https://www.paulaner-shop.de/en/detail/0192bf41f79b71ee8fcee6b5e43efdea",
+        "quote": "1.0 l glass mug",
+        "publisher": "Paulaner"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/your-essential-guide-to-lager-drinkware",
+        "quote": "maß, masskrug",
+        "publisher": "Craft Beer & Brewing"
+      }
+    ]
+  },
+  {
+    "id": "stein",
+    "name": "Stoneware stein",
+    "otherNames": [
+      "Steinkrug"
+    ],
+    "origin": "Bavaria",
+    "shape": "This stoneware beer mug can have a metal lid.",
+    "typicalCapacity": "0.5 L or 1 L",
+    "rightStyles": [
+      "Märzen",
+      "Doppelbock"
+    ],
+    "wrongStyles": [
+      "Hefeweizen"
+    ],
+    "wrongMatchContext": "Bavarian vase service with room for 500 mL plus foam",
+    "wrongMatchSourceId": "weizen",
+    "reason": "A lid keeps leaves and bugs out of your lager under the beer garden trees.",
+    "difficulty": 2,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": null,
+    "sources": [
+      {
+        "url": "https://www.beerandbrewing.com/dictionary/RAR7ZwJtjb",
+        "quote": "tin-lidded stein for keeping insects and leaves out of beer",
+        "publisher": "The Oxford Companion to Beer"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/dictionary/RAR7ZwJtjb",
+        "quote": "beer gardens in Bavaria",
+        "publisher": "The Oxford Companion to Beer"
+      },
+      {
+        "url": "https://shop.brauerei.bayern/products/starnberger-steinkrug-mit-zinndeckel-0-5-liter",
+        "quote": "Steinkrug mit Zinndeckel 0,5 Liter",
+        "publisher": "Starnberger Brauhaus"
+      },
+      {
+        "url": "https://shop.brauerei.bayern/products/starnberger-steinkrug-mit-zinndeckel-0-5-liter",
+        "quote": "Steinzeugbierkrug",
+        "publisher": "Starnberger Brauhaus"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/dictionary/RAR7ZwJtjb",
+        "quote": "resized to exactly 1 liter",
+        "publisher": "The Oxford Companion to Beer"
+      },
+      {
+        "url": "https://www.bayerischekueche.de/wp-content/uploads/2017/07/4_Schulungsunterlagen-Ausgezeichnete-Bierkultur.pdf#page=22",
+        "quote": "Märzen:",
+        "publisher": "Ausgezeichnete Bierkultur / Bayerische Küche"
+      },
+      {
+        "url": "https://www.bayerischekueche.de/wp-content/uploads/2017/07/4_Schulungsunterlagen-Ausgezeichnete-Bierkultur.pdf#page=22",
+        "quote": "Seidel, Steinkrug",
+        "publisher": "Ausgezeichnete Bierkultur / Bayerische Küche"
+      },
+      {
+        "url": "https://www.bayerischekueche.de/wp-content/uploads/2017/07/4_Schulungsunterlagen-Ausgezeichnete-Bierkultur.pdf#page=22",
+        "quote": "Bockbier/ Doppelbock:",
+        "publisher": "Ausgezeichnete Bierkultur / Bayerische Küche"
+      },
+      {
+        "url": "https://www.bayerischekueche.de/wp-content/uploads/2017/07/4_Schulungsunterlagen-Ausgezeichnete-Bierkultur.pdf#page=22",
+        "quote": "Steinkrug",
+        "publisher": "Ausgezeichnete Bierkultur / Bayerische Küche"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/dictionary/RAR7ZwJtjb",
+        "quote": "German word for “stone.”",
+        "publisher": "The Oxford Companion to Beer"
+      }
+    ]
+  },
+  {
+    "id": "willi",
+    "name": "Willi Becher",
+    "otherNames": [
+      "Willibecher"
+    ],
+    "origin": "Germany",
+    "shape": "The glass widens to a soft shoulder and then tapers back in.",
+    "typicalCapacity": "0.5 L example",
+    "rightStyles": [
+      "Italian pilsner",
+      "Helles"
+    ],
+    "wrongStyles": [
+      "Belgian strong amber ale (Kwak Amber)"
+    ],
+    "wrongMatchContext": "The brewery’s signature serve in a wooden stand",
+    "wrongMatchSourceId": "kwak",
+    "reason": "The slight bend near the top helps your lager keep its foam.",
+    "difficulty": 2,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": null,
+    "sources": [
+      {
+        "url": "https://www.hopculture.com/best-beer-glasses-2021/",
+        "quote": "German glass company Ruhr Glas",
+        "publisher": "Hop Culture"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/your-essential-guide-to-lager-drinkware",
+        "quote": "willibecher",
+        "publisher": "Craft Beer & Brewing"
+      },
+      {
+        "url": "https://shop.erdinger-fanshop.de/en/ebh-willi-becher-trad-0-5l-alt-200399.html",
+        "quote": "Willi Becher 0.5 l",
+        "publisher": "Erdinger"
+      },
+      {
+        "url": "https://www.hopculture.com/best-beer-glasses-2021/",
+        "quote": "Italian pilsners, helles",
+        "publisher": "Hop Culture"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/your-essential-guide-to-lager-drinkware",
+        "quote": "double-conical shape",
+        "publisher": "Craft Beer & Brewing"
+      },
+      {
+        "url": "https://www.wineenthusiast.com/culture/beer/beer-glasses-guide/",
+        "quote": "helps beers retain their head",
+        "publisher": "Wine Enthusiast"
+      },
+      {
+        "url": "https://www.hopculture.com/best-beer-glasses-2021/",
+        "quote": "before curving back toward the top",
+        "publisher": "Hop Culture"
+      }
+    ]
+  },
+  {
+    "id": "stange",
+    "name": "Stange",
+    "otherNames": [
+      "Kölsch-Stange"
+    ],
+    "origin": "Cologne and Düsseldorf, Germany",
+    "shape": "It looks like a tall, slim, straight tube.",
+    "typicalCapacity": "200 mL in Cologne, also 250 mL for Altbier",
+    "rightStyles": [
+      "Kölsch",
+      "Altbier"
+    ],
+    "wrongStyles": [
+      "Festbier"
+    ],
+    "wrongMatchContext": "A full litre at Oktoberfest with room for foam",
+    "wrongMatchSourceId": "mass",
+    "reason": "The small glasses make it easy to bring you a fresh Kölsch with each round.",
+    "difficulty": 2,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": "Kölsch",
+    "sources": [
+      {
+        "url": "https://allaboutbeer.com/article/cologne-dusseldorf-kolsch-altbiers/",
+        "quote": "20-centiliter stange (a tall, narrow, straight-sided glass)",
+        "publisher": "All About Beer"
+      },
+      {
+        "url": "https://allaboutbeer.com/article/cologne-dusseldorf-kolsch-altbiers/",
+        "quote": "both 20 and 25 cl sizes",
+        "publisher": "All About Beer"
+      },
+      {
+        "url": "https://allaboutbeer.com/article/cologne-dusseldorf-kolsch-altbiers/",
+        "quote": "Düsseldorf house-breweries and pubs for serving altbier",
+        "publisher": "All About Beer"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/dictionary/M7s1M6ZdST",
+        "quote": "brewers of Cologne",
+        "publisher": "The Oxford Companion to Beer"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/dictionary/M7s1M6ZdST",
+        "quote": "kölsch-“Stangen” glass",
+        "publisher": "The Oxford Companion to Beer"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/dictionary/M7s1M6ZdST",
+        "quote": "keep fresh beer on the tables",
+        "publisher": "The Oxford Companion to Beer"
+      },
+      {
+        "url": "https://www.beeradvocate.com/beer/101/glassware/",
+        "quote": "traditional German glass",
+        "publisher": "BeerAdvocate"
+      }
+    ]
+  },
+  {
+    "id": "pilsner",
+    "name": "Pilsner glass",
+    "otherNames": [
+      "Pilsener flute",
+      "Pokal (stemmed variant)"
+    ],
+    "origin": "German lager service",
+    "shape": "A tall, slim cone widens toward the rim and may stand on a small stem.",
+    "typicalCapacity": "360 mL example",
+    "rightStyles": [
+      "German pilsner",
+      "Bohemian pilsner"
+    ],
+    "wrongStyles": [
+      "American barleywine"
+    ],
+    "wrongMatchContext": "The CraftBeer.com recommendation for American barleywine",
+    "wrongMatchSourceId": "snifter",
+    "reason": "The narrow glass props up a crown of foam above the rim.",
+    "difficulty": 1,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": "German pilsner",
+    "sources": [
+      {
+        "url": "https://www.craftbeer.com/wp-content/uploads/CB_Food_Course/resources/GlasswareChart.pdf#page=1",
+        "quote": "Pilsener Flute",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/your-essential-guide-to-lager-drinkware",
+        "quote": "supports that photogenic, above-the-rim foam",
+        "publisher": "Craft Beer & Brewing"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/german-style-pilsener",
+        "quote": "German-Style Pilsner",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/german-style-pilsener",
+        "quote": "Flute",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/bohemian-style-pilsener",
+        "quote": "Bohemian-Style Pilsener",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/bohemian-style-pilsener",
+        "quote": "Flute",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.cicerone.org/sites/default/files/resources/Beer_and_Food_English.pdf#page=10",
+        "quote": "Classic Pilsner Flute",
+        "publisher": "Brewers Association (hosted by Cicerone)"
+      },
+      {
+        "url": "https://www.cicerone.org/sites/default/files/resources/Beer_and_Food_English.pdf#page=10",
+        "quote": "360",
+        "publisher": "Brewers Association (hosted by Cicerone)"
+      },
+      {
+        "url": "https://hibernianbrewingschool.ie/beer-glassware-the-correct-glass-for-your-beer/",
+        "quote": "tall, slender and tapered",
+        "publisher": "Hibernian Brewing School"
+      },
+      {
+        "url": "https://hibernianbrewingschool.ie/beer-glassware-the-correct-glass-for-your-beer/",
+        "quote": "A Pokal is a European Pilsner glass with a stem",
+        "publisher": "Hibernian Brewing School"
+      },
+      {
+        "url": "https://www.bayerischekueche.de/wp-content/uploads/2017/07/4_Schulungsunterlagen-Ausgezeichnete-Bierkultur.pdf#page=22",
+        "quote": "hohe Tulpe, Pokal",
+        "publisher": "Ausgezeichnete Bierkultur / Bayerische Küche"
+      }
+    ]
+  },
+  {
+    "id": "weizen",
+    "name": "Weizen vase",
+    "otherNames": [
+      "Weizenbierglas",
+      "Weißbierglas"
+    ],
+    "origin": "Bavaria",
+    "shape": "The tall glass curves outward into a bulb at the top.",
+    "typicalCapacity": "500 mL of beer plus foam space",
+    "rightStyles": [
+      "Hefeweizen",
+      "Dunkelweizen"
+    ],
+    "wrongStyles": [
+      "American barleywine"
+    ],
+    "wrongMatchContext": "The CraftBeer.com recommendation for American barleywine",
+    "wrongMatchSourceId": "snifter",
+    "reason": "A half-litre of wheat beer gets room for its towering foam cap.",
+    "difficulty": 1,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": "Hefeweizen",
+    "sources": [
+      {
+        "url": "https://www.craftbeer.com/styles/german-style-hefeweizen",
+        "quote": "German-Style Hefeweizen",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/german-style-hefeweizen",
+        "quote": "weizen vase, a large curvaceous glass",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/german-style-hefeweizen",
+        "quote": "corrals its large, persistent foam cap",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/german-style-dunkelweizen",
+        "quote": "German-Style Dunkelweizen",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/german-style-dunkelweizen",
+        "quote": "Vase",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.bayerischekueche.de/wp-content/uploads/2017/07/4_Schulungsunterlagen-Ausgezeichnete-Bierkultur.pdf#page=22",
+        "quote": "Weißbierglas, Weizenbierglas",
+        "publisher": "Ausgezeichnete Bierkultur / Bayerische Küche"
+      },
+      {
+        "url": "https://vinepair.com/articles/best-beer-glasses-2018/",
+        "quote": "tall shape, and bulbous top section",
+        "publisher": "VinePair"
+      },
+      {
+        "url": "https://hibernianbrewingschool.ie/beer-glassware-the-correct-glass-for-your-beer/",
+        "quote": "Bavarian Weizen Glass",
+        "publisher": "Hibernian Brewing School"
+      },
+      {
+        "url": "https://www.cicerone.org/sites/default/files/resources/Beer_and_Food_English.pdf#page=10",
+        "quote": "Weissbier “Vase”",
+        "publisher": "Brewers Association (hosted by Cicerone)"
+      },
+      {
+        "url": "https://www.cicerone.org/sites/default/files/resources/Beer_and_Food_English.pdf#page=10",
+        "quote": "500",
+        "publisher": "Brewers Association (hosted by Cicerone)"
+      }
+    ]
+  },
+  {
+    "id": "tulip",
+    "name": "Stemmed tulip",
+    "otherNames": [
+      "Belgian tulip"
+    ],
+    "origin": "Belgian brewing tradition",
+    "shape": "A round bowl on a stem pinches in and then flares at the lip.",
+    "typicalCapacity": "33 cL bottle plus headroom in the Duvel glass",
+    "rightStyles": [
+      "Belgian tripel",
+      "Belgian saison"
+    ],
+    "wrongStyles": [
+      "Kölsch"
+    ],
+    "wrongMatchContext": "Cologne pub service in a straight 200 mL glass",
+    "wrongMatchSourceId": "stange",
+    "reason": "Duvel credits the narrow neck with keeping bubbles in the beer and foam on top.",
+    "difficulty": 2,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": null,
+    "sources": [
+      {
+        "url": "https://allaboutbeer.com/article/glassware-directory/",
+        "quote": "Belgian glassware",
+        "publisher": "All About Beer"
+      },
+      {
+        "url": "https://www.duvel.com/en/history",
+        "quote": "tulip-shaped beer glass",
+        "publisher": "Duvel Moortgat"
+      },
+      {
+        "url": "https://www.duvel.com/en/history",
+        "quote": "entire 33 cl bottle",
+        "publisher": "Duvel Moortgat"
+      },
+      {
+        "url": "https://www.duvel.com/en/history",
+        "quote": "retain the carbonation, therefore preserving the head",
+        "publisher": "Duvel Moortgat"
+      },
+      {
+        "url": "https://www.craftbeer.com/wp-content/uploads/CB_Food_Course/BeerAndFoodCourse_LR.pdf#page=36",
+        "quote": "footed Belgian-Style Tulip",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.gloucestershire.camra.org.uk/WP25/Tippler/The_Tippler_Spring_25.pdf#page=56",
+        "quote": "Curved bowl with a flared lip",
+        "publisher": "Gloucestershire CAMRA / The Tippler"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/belgian-style-tripel",
+        "quote": "Belgian-Style Tripel",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/belgian-style-tripel",
+        "quote": "Tulip",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.beeradvocate.com/beer/101/glassware/",
+        "quote": "Belgian Saison",
+        "publisher": "BeerAdvocate"
+      },
+      {
+        "url": "https://www.duvel.com/en/history",
+        "quote": "narrows towards the top",
+        "publisher": "Duvel Moortgat"
+      }
+    ]
+  },
+  {
+    "id": "snifter",
+    "name": "Snifter",
+    "otherNames": [
+      "Beer snifter"
+    ],
+    "origin": "unknown",
+    "shape": "A broad, round bowl on a short stem closes in at the mouth.",
+    "typicalCapacity": "13 US fl oz example",
+    "rightStyles": [
+      "American barleywine",
+      "English old ale"
+    ],
+    "wrongStyles": [
+      "Festbier"
+    ],
+    "wrongMatchContext": "A full litre at Oktoberfest with room for foam",
+    "wrongMatchSourceId": "mass",
+    "reason": "Cup the bowl in your hands and the beer gently warms as you sip.",
+    "difficulty": 2,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": "American barleywine",
+    "sources": [
+      {
+        "url": "https://www.gloucestershire.camra.org.uk/WP25/Tippler/The_Tippler_Spring_25.pdf#page=56",
+        "quote": "Short stem with a wide bowl and narrow opening",
+        "publisher": "Gloucestershire CAMRA / The Tippler"
+      },
+      {
+        "url": "https://www.craftbeer.com/wp-content/uploads/CB_Food_Course/resources/GlasswareChart.pdf#page=1",
+        "quote": "cupping the glass in the hand to warm the beer",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/american-barley-wine",
+        "quote": "American Barley Wine",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/american-barley-wine",
+        "quote": "Snifter",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/english-style-old-ale",
+        "quote": "English-Style Old Ale",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/english-style-old-ale",
+        "quote": "Snifter",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.marinamarket.com/beverages/beer-wine/glassware/founders-snifter-13oz/",
+        "quote": "FOUNDERS SNIFTER 13oz",
+        "publisher": "Marina Market"
+      },
+      {
+        "url": "https://www.marinamarket.com/beverages/beer-wine/glassware/founders-snifter-13oz/",
+        "quote": "Snifter Beer Glass",
+        "publisher": "Marina Market"
+      }
+    ]
+  },
+  {
+    "id": "goblet",
+    "name": "Goblet",
+    "otherNames": [
+      "Chalice",
+      "Abbey goblet"
+    ],
+    "origin": "Belgian abbey and Trappist service",
+    "shape": "A broad open bowl rests on a substantial stem and foot.",
+    "typicalCapacity": "33 cL typical serve",
+    "rightStyles": [
+      "Belgian dubbel",
+      "Belgian quadrupel"
+    ],
+    "wrongStyles": [
+      "Kölsch"
+    ],
+    "wrongMatchContext": "Cologne pub service in a straight 200 mL glass",
+    "wrongMatchSourceId": "stange",
+    "reason": "A roomy bowl leaves space for a big head on an abbey ale.",
+    "difficulty": 1,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": "Belgian dubbel",
+    "sources": [
+      {
+        "url": "https://belgianbeerglassmuseum.org/explainers/glass-styles/",
+        "quote": "broad bowl with a substantial stem and foot",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://belgianbeerglassmuseum.org/explainers/glass-styles/",
+        "quote": "ample room for a substantial head",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://belgianbeerglassmuseum.org/explainers/glass-styles/",
+        "quote": "Belgian Trappist and abbey beers",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://belgianbeerglassmuseum.org/explainers/glass-styles/",
+        "quote": "Chalice",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://www.beeradvocate.com/beer/101/glassware/",
+        "quote": "Belgian Dubbel",
+        "publisher": "BeerAdvocate"
+      },
+      {
+        "url": "https://www.beeradvocate.com/beer/101/glassware/",
+        "quote": "Belgian Quadrupel",
+        "publisher": "BeerAdvocate"
+      },
+      {
+        "url": "https://allaboutbeer.com/article/the-glass/",
+        "quote": "usually holding 33cl of beer",
+        "publisher": "All About Beer"
+      },
+      {
+        "url": "https://www.cicerone.org/sites/default/files/resources/Beer_and_Food_English.pdf#page=10",
+        "quote": "Stemmed Abbey Goblet",
+        "publisher": "Brewers Association (hosted by Cicerone)"
+      }
+    ]
+  },
+  {
+    "id": "thistle",
+    "name": "Thistle glass",
+    "otherNames": [
+      "Modified tulip"
+    ],
+    "origin": "unknown",
+    "shape": "A round lower bowl pulls in sharply at the waist and opens again at the rim.",
+    "typicalCapacity": "33 cL Gordon example",
+    "rightStyles": [
+      "Scotch ale",
+      "Scottish ale"
+    ],
+    "wrongStyles": [
+      "Festbier"
+    ],
+    "wrongMatchContext": "A full litre at Oktoberfest with room for foam",
+    "wrongMatchSourceId": "mass",
+    "reason": "The round bowl gives you room to swirl a rich ale and smell it before you sip.",
+    "difficulty": 3,
+    "confidence": "low",
+    "contested": true,
+    "prototypeStyle": null,
+    "sources": [
+      {
+        "url": "https://belgianbeerglassmuseum.org/glasses/bbg052-gordon-finest-beers-scotch-ale-belgian-scotch-ale/",
+        "quote": "rounded lower bowl narrowing dramatically through the middle before flaring out again",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://belgianbeerglassmuseum.org/glasses/bbg052-gordon-finest-beers-scotch-ale-belgian-scotch-ale/",
+        "quote": "33cl",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://static1.squarespace.com/static/59283b71ebbd1a6e1e09d825/t/5bd4e68953450ad68f23e250/1540679307477/bevspot-glassware-guides-beer-2018-trade-shows-preview%2B%281%29.pdf#page=6",
+        "quote": "The bulb-like bowl lets drinkers swirl around the beer",
+        "publisher": "BevSpot"
+      },
+      {
+        "url": "https://static1.squarespace.com/static/59283b71ebbd1a6e1e09d825/t/5bd4e68953450ad68f23e250/1540679307477/bevspot-glassware-guides-beer-2018-trade-shows-preview%2B%281%29.pdf#page=6",
+        "quote": "Scottish Ales",
+        "publisher": "BevSpot"
+      },
+      {
+        "url": "https://www.casketbeer.com/home/2025/1/4/scottish-ale-and-the-thistle-glass-tradition-or-trash",
+        "quote": "never a regularly used vessel for the consumption of beer in Scotland",
+        "publisher": "Casket Beer"
+      },
+      {
+        "url": "https://www.casketbeer.com/home/2025/1/4/scottish-ale-and-the-thistle-glass-tradition-or-trash",
+        "quote": "now sold as Gordon Scotch Ale",
+        "publisher": "Casket Beer"
+      },
+      {
+        "url": "https://www.beeradvocate.com/beer/101/glassware/",
+        "quote": "Scotch Ales are often served in a \"thistle glass,\"",
+        "publisher": "BeerAdvocate"
+      },
+      {
+        "url": "https://www.beeradvocate.com/beer/101/glassware/",
+        "quote": "modified tulip glass",
+        "publisher": "BeerAdvocate"
+      }
+    ]
+  },
+  {
+    "id": "teku",
+    "name": "TeKu",
+    "otherNames": [
+      "TeKu 3.0"
+    ],
+    "origin": "Italy",
+    "shape": "An angular bowl on a stem narrows into a short chimney with a curved lip.",
+    "typicalCapacity": "33 or 42 cL (Rastal TeKu 3.0)",
+    "rightStyles": [
+      "Hazy IPA",
+      "Fruited sour"
+    ],
+    "wrongStyles": [
+      "Festbier"
+    ],
+    "wrongMatchContext": "A full litre at Oktoberfest with room for foam",
+    "wrongMatchSourceId": "mass",
+    "reason": "The little chimney gathers the aromas where you can smell them.",
+    "difficulty": 3,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": null,
+    "sources": [
+      {
+        "url": "https://www.baladin.it/en/teku",
+        "quote": "produced in Italy",
+        "publisher": "Birrificio Baladin"
+      },
+      {
+        "url": "https://www.baladin.it/en/teku",
+        "quote": "universal beer glass",
+        "publisher": "Birrificio Baladin"
+      },
+      {
+        "url": "https://rastal.com/fileadmin/data_www.rastal.de/Dokumente/Kataloge/Crafted_Design_for_Craft_Beer/Crafted_Design_for_Craft_Beer.pdf#page=3",
+        "quote": "Teku 3.0",
+        "publisher": "Rastal"
+      },
+      {
+        "url": "https://rastal.com/fileadmin/data_www.rastal.de/Dokumente/Kataloge/Crafted_Design_for_Craft_Beer/Crafted_Design_for_Craft_Beer.pdf#page=3",
+        "quote": "33,0 cl",
+        "publisher": "Rastal"
+      },
+      {
+        "url": "https://rastal.com/fileadmin/data_www.rastal.de/Dokumente/Kataloge/Crafted_Design_for_Craft_Beer/Crafted_Design_for_Craft_Beer.pdf#page=3",
+        "quote": "42,0 cl",
+        "publisher": "Rastal"
+      },
+      {
+        "url": "https://rastal.com/fileadmin/data_www.rastal.de/Dokumente/Kataloge/Crafted_Design_for_Craft_Beer/Crafted_Design_for_Craft_Beer.pdf#page=3",
+        "quote": "relatively small chimney-shaped upper bowl",
+        "publisher": "Rastal"
+      },
+      {
+        "url": "https://rastal.com/fileadmin/data_www.rastal.de/Dokumente/Kataloge/Crafted_Design_for_Craft_Beer/Crafted_Design_for_Craft_Beer.pdf#page=3",
+        "quote": "concentrates aromas",
+        "publisher": "Rastal"
+      },
+      {
+        "url": "https://www.hopculture.com/best-beer-glasses-2021/",
+        "quote": "hazy IPAs, fruited sours",
+        "publisher": "Hop Culture"
+      },
+      {
+        "url": "https://www.wineenthusiast.com/culture/beer/beer-glasses-guide/",
+        "quote": "stemmed affair has an angular bowl and curved lip",
+        "publisher": "Wine Enthusiast"
+      },
+      {
+        "url": "https://www.baladin.it/en/teku",
+        "quote": "With all our Baladin beers",
+        "publisher": "Birrificio Baladin"
+      }
+    ]
+  },
+  {
+    "id": "ipa",
+    "name": "IPA glass",
+    "otherNames": [
+      "Spiegelau IPA glass"
+    ],
+    "origin": "German and US collaboration",
+    "shape": "A slim, stemless glass has a ridged base and a wide mouth.",
+    "typicalCapacity": "540 mL",
+    "rightStyles": [
+      "American IPA",
+      "Imperial IPA"
+    ],
+    "wrongStyles": [
+      "Kölsch"
+    ],
+    "wrongMatchContext": "Cologne pub service in a straight 200 mL glass",
+    "wrongMatchSourceId": "stange",
+    "reason": "The ridges stir up the beer while the narrow profile steers hop aromas to your nose.",
+    "difficulty": 2,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": "American IPA",
+    "sources": [
+      {
+        "url": "https://www.craftbrewingbusiness.com/news/sierra-nevada-dogfish-head-help-engineer-ultimate-ipa-glass/",
+        "quote": "German glass experts",
+        "publisher": "Craft Brewing Business"
+      },
+      {
+        "url": "https://www.craftbrewingbusiness.com/news/sierra-nevada-dogfish-head-help-engineer-ultimate-ipa-glass/",
+        "quote": "two of the leading IPA brewers in the United States",
+        "publisher": "Craft Brewing Business"
+      },
+      {
+        "url": "https://www.bostonmagazine.com/restaurants/2013/02/28/liquid-diet-the-new-way-to-drink-suds/",
+        "quote": "American IPA",
+        "publisher": "Boston Magazine"
+      },
+      {
+        "url": "https://www.bostonmagazine.com/restaurants/2013/02/28/liquid-diet-the-new-way-to-drink-suds/",
+        "quote": "imperial, dark, and fruit IPAs",
+        "publisher": "Boston Magazine"
+      },
+      {
+        "url": "https://www.bostonmagazine.com/restaurants/2013/02/28/liquid-diet-the-new-way-to-drink-suds/",
+        "quote": "base with undulating ridges to aerate the beer",
+        "publisher": "Boston Magazine"
+      },
+      {
+        "url": "https://www.bostonmagazine.com/restaurants/2013/02/28/liquid-diet-the-new-way-to-drink-suds/",
+        "quote": "slender figure to funnel hop aromas",
+        "publisher": "Boston Magazine"
+      },
+      {
+        "url": "https://www.spiegelau.com/en/shop/craft-beer-glasses/ipa-4992662",
+        "quote": "Stemless glass",
+        "publisher": "Spiegelau"
+      },
+      {
+        "url": "https://www.spiegelau.com/en/shop/craft-beer-glasses/ipa-4992662",
+        "quote": "supports foam retention",
+        "publisher": "Spiegelau"
+      },
+      {
+        "url": "https://static1.squarespace.com/static/66f3e8022311ca58925b0df8/t/67e50425f960cc0c1ed269a1/1743062071271/Spiegelau_2025_EN_compressed.pdf#page=20",
+        "quote": "IPA GLASS",
+        "publisher": "Spiegelau (2025 catalogue)"
+      },
+      {
+        "url": "https://static1.squarespace.com/static/66f3e8022311ca58925b0df8/t/67e50425f960cc0c1ed269a1/1743062071271/Spiegelau_2025_EN_compressed.pdf#page=20",
+        "quote": "540 ml",
+        "publisher": "Spiegelau (2025 catalogue)"
+      },
+      {
+        "url": "https://vinepair.com/articles/best-beer-glasses-2018/",
+        "quote": "wide open mouth",
+        "publisher": "VinePair"
+      },
+      {
+        "url": "https://www.craftbrewingbusiness.com/news/sierra-nevada-dogfish-head-help-engineer-ultimate-ipa-glass/",
+        "quote": "Dogfish Head",
+        "publisher": "Craft Brewing Business"
+      },
+      {
+        "url": "https://www.craftbrewingbusiness.com/news/sierra-nevada-dogfish-head-help-engineer-ultimate-ipa-glass/",
+        "quote": "Sierra Nevada",
+        "publisher": "Craft Brewing Business"
+      }
+    ]
+  },
+  {
+    "id": "stout",
+    "name": "Stout glass",
+    "otherNames": [
+      "Spiegelau Stout Glass"
+    ],
+    "origin": "German and US collaboration",
+    "shape": "A hollow base opens into a wider cone-shaped bowl.",
+    "typicalCapacity": "600 mL",
+    "rightStyles": [
+      "Oatmeal stout",
+      "Milk stout"
+    ],
+    "wrongStyles": [
+      "Kölsch"
+    ],
+    "wrongMatchContext": "Cologne pub service in a straight 200 mL glass",
+    "wrongMatchSourceId": "stange",
+    "reason": "The makers designed the base to send fragrant foam up into the bowl as you pour.",
+    "difficulty": 2,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": null,
+    "sources": [
+      {
+        "url": "https://www.craftbrewingbusiness.com/news/new-stout-glass-developed-spiegelau-riedel-left-hand-rogue/",
+        "quote": "Spiegelau’s German factory",
+        "publisher": "Craft Brewing Business"
+      },
+      {
+        "url": "https://www.craftbrewingbusiness.com/news/new-stout-glass-developed-spiegelau-riedel-left-hand-rogue/",
+        "quote": "Left Hand and Rogue",
+        "publisher": "Craft Brewing Business"
+      },
+      {
+        "url": "https://www.craftbrewingbusiness.com/news/new-stout-glass-developed-spiegelau-riedel-left-hand-rogue/",
+        "quote": "Shakespeare Oatmeal Stout to Left Hand Brewing’s Milk Stout",
+        "publisher": "Craft Brewing Business"
+      },
+      {
+        "url": "https://basilandsalt.com/2014/04/10/spiegelau-partners-with-left-hand-brewing-company-and-rogue-ales-to-develop-the-worlds-first-stout-specific-glass/",
+        "quote": "open bottom glass base drives beer and aromatic foam upward",
+        "publisher": "Spiegelau via Basil & Salt"
+      },
+      {
+        "url": "https://basilandsalt.com/2014/04/10/spiegelau-partners-with-left-hand-brewing-company-and-rogue-ales-to-develop-the-worlds-first-stout-specific-glass/",
+        "quote": "Wider, conical bowl",
+        "publisher": "Spiegelau via Basil & Salt"
+      },
+      {
+        "url": "https://static1.squarespace.com/static/66f3e8022311ca58925b0df8/t/67e50425f960cc0c1ed269a1/1743062071271/Spiegelau_2025_EN_compressed.pdf#page=20",
+        "quote": "STOUT GLASS",
+        "publisher": "Spiegelau (2025 catalogue)"
+      },
+      {
+        "url": "https://static1.squarespace.com/static/66f3e8022311ca58925b0df8/t/67e50425f960cc0c1ed269a1/1743062071271/Spiegelau_2025_EN_compressed.pdf#page=20",
+        "quote": "600 ml",
+        "publisher": "Spiegelau (2025 catalogue)"
+      },
+      {
+        "url": "https://vinepair.com/articles/best-beer-glasses-2018/",
+        "quote": "Longmont, Colorado’s Left Hand Brewing",
+        "publisher": "VinePair"
+      },
+      {
+        "url": "https://vinepair.com/articles/best-beer-glasses-2018/",
+        "quote": "Newport, Oregon’s Rogue Ales",
+        "publisher": "VinePair"
+      },
+      {
+        "url": "https://www.craftbrewingbusiness.com/news/new-stout-glass-developed-spiegelau-riedel-left-hand-rogue/",
+        "quote": "Stout Glass",
+        "publisher": "Craft Brewing Business"
+      }
+    ]
+  },
+  {
+    "id": "taster",
+    "name": "Taster glass",
+    "otherNames": [
+      "Flight glass",
+      "Belgian stacking taster (example)"
+    ],
+    "origin": "US brewpub flight service",
+    "shape": "This small flight glass has a round bowl and a foot.",
+    "typicalCapacity": "5 US fl oz example",
+    "rightStyles": [
+      "Mexican lager with lime",
+      "Light lager"
+    ],
+    "wrongStyles": [
+      "Festbier"
+    ],
+    "wrongMatchContext": "A full litre at Oktoberfest with room for foam",
+    "wrongMatchSourceId": "mass",
+    "reason": "Small pours let you compare several beers side by side in one flight.",
+    "difficulty": 1,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": null,
+    "sources": [
+      {
+        "url": "https://mkt.libbey.com/hubfs/EU-FS-156-Beer%20Brochure_CA-EN_final.pdf#page=7",
+        "quote": "Belgian Stacking Taster",
+        "publisher": "Libbey"
+      },
+      {
+        "url": "https://mkt.libbey.com/hubfs/EU-FS-156-Beer%20Brochure_CA-EN_final.pdf#page=7",
+        "quote": "5 oz./14.8 cl./148 ml.",
+        "publisher": "Libbey"
+      },
+      {
+        "url": "https://restaurantequipment.com/collections/glassware/products/3816-libbey-belgian-beer-taster-glass-5-oz",
+        "quote": "Footed Snifter",
+        "publisher": "Cresco Resco"
+      },
+      {
+        "url": "https://restaurantequipment.com/collections/glassware/products/3816-libbey-belgian-beer-taster-glass-5-oz",
+        "quote": "Globe-style bowl",
+        "publisher": "Cresco Resco"
+      },
+      {
+        "url": "https://restaurantequipment.com/collections/glassware/products/3816-libbey-belgian-beer-taster-glass-5-oz",
+        "quote": "purpose-built for beer sampling flights",
+        "publisher": "Cresco Resco"
+      },
+      {
+        "url": "https://www.greatlakesbrewing.com/brewpub",
+        "quote": "5 oz. pour of everything on our tap list.",
+        "publisher": "Great Lakes Brewing Co."
+      },
+      {
+        "url": "https://www.greatlakesbrewing.com/brewpub",
+        "quote": "Mexican Lager with Lime and Cold Rush Premium Light Lager",
+        "publisher": "Great Lakes Brewing Co."
+      }
+    ]
+  },
+  {
+    "id": "flute",
+    "name": "Sparkling beer flute",
+    "otherNames": [
+      "Champagne-style flute"
+    ],
+    "origin": "Belgian fruit beer service",
+    "shape": "A tall, slender bowl rises from a stem above a round foot.",
+    "typicalCapacity": "33 cL Kriek example",
+    "rightStyles": [
+      "Bière brut",
+      "Kriek"
+    ],
+    "wrongStyles": [
+      "Festbier"
+    ],
+    "wrongMatchContext": "A full litre at Oktoberfest with room for foam",
+    "wrongMatchSourceId": "mass",
+    "reason": "Watch the bubbles travel all the way up that long, narrow glass.",
+    "difficulty": 3,
+    "confidence": "high",
+    "contested": false,
+    "prototypeStyle": "Bière brut",
+    "sources": [
+      {
+        "url": "https://belgianbeerglassmuseum.org/glasses/bbg131/",
+        "quote": "33cl",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://belgianbeerglassmuseum.org/glasses/bbg131/",
+        "quote": "This tall flute-style glass was designed for Bloesem Kriek",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://belgianbeerglassmuseum.org/glasses/bbg131/",
+        "quote": "simple footed profile",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://belgianbeerglassmuseum.org/glasses/bbg254/",
+        "quote": "slender Mort Subite flute",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://belgianbeerglassmuseum.org/glasses/bbg254/",
+        "quote": "a short, substantial stem",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://belgianbeerglassmuseum.org/glasses/bbg254/",
+        "quote": "showcase a beer's clarity and lively bubbles",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://www.themaltmiller.co.uk/blog/types-of-beer-glasses-guide/",
+        "quote": "Bière brut, sparkling fruit beer",
+        "publisher": "The Malt Miller"
+      },
+      {
+        "url": "https://allaboutbeer.com/article/glassware-directory/",
+        "quote": "Deus flute",
+        "publisher": "All About Beer"
+      },
+      {
+        "url": "https://belgianbeerglassmuseum.org/glasses/bbg254/",
+        "quote": "broad circular foot",
+        "publisher": "The Belgian Beer Glass Museum"
+      },
+      {
+        "url": "https://hibernianbrewingschool.ie/beer-glassware-the-correct-glass-for-your-beer/",
+        "quote": "traditional champagne glass",
+        "publisher": "Hibernian Brewing School"
+      }
+    ]
+  },
+  {
+    "id": "kwak",
+    "name": "Kwak glass",
+    "otherNames": [
+      "Coachman’s glass",
+      "Stirrup glass"
+    ],
+    "origin": "Belgium, Bosteels Brewery",
+    "shape": "A narrow neck leads down to a round bulb supported by a wooden stand.",
+    "typicalCapacity": "33 cL example",
+    "rightStyles": [
+      "Belgian strong amber ale (Kwak Amber)",
+      "Belgian blonde (Kwak Blonde)"
+    ],
+    "wrongStyles": [
+      "Kölsch"
+    ],
+    "wrongMatchContext": "Cologne pub service in a straight 200 mL glass",
+    "wrongMatchSourceId": "stange",
+    "reason": "The wooden stand does the job of a foot so the round bottom can sit upright.",
+    "difficulty": 3,
+    "confidence": "medium",
+    "contested": false,
+    "prototypeStyle": "Belgian strong amber ale (Kwak Amber)",
+    "sources": [
+      {
+        "url": "https://www.beerandbrewing.com/dictionary/s5Tg2DRcVp",
+        "quote": "stemless coachman’s glass",
+        "publisher": "The Oxford Companion to Beer"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/dictionary/VCaIsCCfNI",
+        "quote": "small version of a yard of ale glass",
+        "publisher": "The Oxford Companion to Beer"
+      },
+      {
+        "url": "https://www.beerandbrewing.com/dictionary/VCaIsCCfNI",
+        "quote": "wooden stand, with the bulbous end",
+        "publisher": "The Oxford Companion to Beer"
+      },
+      {
+        "url": "https://www.kwak.be/",
+        "quote": "Bosteels Brewery in Buggenhout, Belgium",
+        "publisher": "Kwak"
+      },
+      {
+        "url": "https://www.kwak.be/",
+        "quote": "original Kwak Amber, a strong amber beer",
+        "publisher": "Kwak"
+      },
+      {
+        "url": "https://www.kwak.be/",
+        "quote": "Kwak Blonde",
+        "publisher": "Kwak"
+      },
+      {
+        "url": "https://www.kwak.be/",
+        "quote": "pour Kwak in a Kwak glass",
+        "publisher": "Kwak"
+      },
+      {
+        "url": "https://www.belgianbeerfactory.com/en/glass-kwak-nieuw-33cl.html",
+        "quote": "Glass Kwak Nieuw 33Cl",
+        "publisher": "Belgian Beer Factory"
+      },
+      {
+        "url": "https://allaboutglass.cmog.org/glass-dictionary/y",
+        "quote": "long and narrow neck",
+        "publisher": "Corning Museum of Glass"
+      },
+      {
+        "url": "https://s3.eu-west-2.amazonaws.com/media.jamesclay.co.uk/member-area/James-Clay-Winter-Brochure-2025-26.pdf#page=18",
+        "quote": "Stirrup Glass and Wooden Stand",
+        "publisher": "James Clay & Sons (winter trade catalogue)"
+      },
+      {
+        "url": "https://s3.eu-west-2.amazonaws.com/media.jamesclay.co.uk/member-area/James-Clay-Winter-Brochure-2025-26.pdf#page=18",
+        "quote": "held upright in a wooden stand",
+        "publisher": "James Clay & Sons (winter trade catalogue)"
+      },
+      {
+        "url": "https://www.bosteelsbrewery.com/kwak",
+        "quote": "Kwak Amber beer was joined by two new beers",
+        "publisher": "Bosteels Brewery"
+      }
+    ]
+  },
+  {
+    "id": "tankard",
+    "name": "Pewter tankard",
+    "otherNames": [
+      "Tankard"
+    ],
+    "origin": "English pub tradition",
+    "shape": "This straight-sided pewter cup has a square handle.",
+    "typicalCapacity": "1 imperial pint example",
+    "rightStyles": [
+      "English bitter",
+      "Stout"
+    ],
+    "wrongStyles": [
+      "Kölsch"
+    ],
+    "wrongMatchContext": "Cologne pub service in a straight 200 mL glass",
+    "wrongMatchSourceId": "stange",
+    "reason": "Grab the handle and your hand stays off the beer-filled sides.",
+    "difficulty": 2,
+    "confidence": "low",
+    "contested": false,
+    "prototypeStyle": null,
+    "sources": [
+      {
+        "url": "https://www.beerandbrewing.com/dictionary/ERoycJ0Zj2",
+        "quote": "In 10th-century Saxon England, the conventional beer vessel was a wooden tankard",
+        "publisher": "The Oxford Companion to Beer"
+      },
+      {
+        "url": "https://www.wentworth-pewter.com/dept/tankards_d01686.htm",
+        "quote": "1 pint capacity pewter tankard",
+        "publisher": "Wentworth Pewter"
+      },
+      {
+        "url": "https://www.wentworth-pewter.com/dept/tankards_d01686.htm",
+        "quote": "Square handle",
+        "publisher": "Wentworth Pewter"
+      },
+      {
+        "url": "https://www.wentworth-pewter.com/dept/tankards_d01686.htm",
+        "quote": "classic straight-sided designs",
+        "publisher": "Wentworth Pewter"
+      },
+      {
+        "url": "https://www.wentworth-pewter.com/dept/tankards_d01686.htm",
+        "quote": "your favourite ale or stout",
+        "publisher": "Wentworth Pewter"
+      },
+      {
+        "url": "https://allaboutbeer.com/wp-content/uploads/2009/08/BEER-101_ed.pdf#page=14",
+        "quote": "handle, which protects the beer from the warmth of your hand",
+        "publisher": "All About Beer"
+      },
+      {
+        "url": "https://camra.org.uk/pubs/bottlescrue-london-154761",
+        "quote": "dispensing real ale",
+        "publisher": "CAMRA"
+      },
+      {
+        "url": "https://camra.org.uk/pubs/bottlescrue-london-154761",
+        "quote": "Pewter tankards",
+        "publisher": "CAMRA"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/english-style-bitter",
+        "quote": "English-Style Bitter",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://www.craftbeer.com/styles/english-style-bitter",
+        "quote": "commonly associated with cask-conditioned beers",
+        "publisher": "Brewers Association / CraftBeer.com"
+      },
+      {
+        "url": "https://allaboutbeer.com/article/from-skull-cup-to-pint-glass/",
+        "quote": "20 Imperial ounces",
+        "publisher": "All About Beer"
+      }
+    ]
+  }
+]

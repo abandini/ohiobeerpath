@@ -110,8 +110,8 @@ app.use('*', async (c, next) => {
 });
 
 // Security headers on every response, and no ad loader on screens without publisher content (AdSense policy):
-// error pages, legal pages and account screens.
-const NO_AD_PATHS = /^\/(privacy|terms|login|signup|account|admin)(\/|$)/;
+// error pages, legal pages and account screens. The glass quiz is also ad-free.
+const NO_AD_PATHS = /^\/(privacy|terms|login|signup|account|admin|glass-game)(\/|$)/;
 // Content security policy for HTML pages. The Google hosts are the set the sister network sites already serve
 // ads and analytics with; the rest are what these templates load (Bootstrap and icons from jsDelivr, Leaflet from
 // unpkg, Google Fonts, OpenStreetMap tiles, embed and search). Inline scripts and handlers are still allowed
@@ -348,6 +348,7 @@ app.get('/sitemap.xml', async (c) => {
       ...availableRoads().map((r) => ({ url: `/roads/${r.config.slug}`, priority: '0.7', changefreq: 'monthly', lastmod: r.checkedTo })),
     ] : []),
     { url: '/nearby', priority: '0.7', changefreq: 'weekly', lastmod: latest },
+    { url: '/glass-game', priority: '0.6', changefreq: 'daily', lastmod: '' },
     { url: '/blog', priority: '0.6', changefreq: 'weekly', lastmod: '' },
     { url: '/itinerary', priority: '0.6', changefreq: 'monthly', lastmod: '' },
     { url: '/about', priority: '0.5', changefreq: 'monthly', lastmod: '' },

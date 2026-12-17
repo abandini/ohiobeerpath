@@ -9,6 +9,7 @@ import { getTapList, listTapLists } from '../services/taplist';
 import { roadTripPage, roadsIndexPage } from '../templates/road-trip';
 import { availableRoads, roadBySlug } from '../data/roads';
 import { regionsPage, regionDetailPage } from '../templates/regions';
+import { glassGamePage } from '../templates/glass-game';
 import { nearbyPage } from '../templates/nearby';
 import { itineraryPage } from '../templates/itinerary';
 import { trailsPage, trailDetailPage, Trail } from '../templates/trails';
@@ -242,6 +243,8 @@ pages.get('/regions/:region', async (c) => {
   const html = regionDetailPage(region, breweries, { subdomain });
   return c.html(html);
 });
+
+pages.get('/glass-game', (c) => c.html(glassGamePage(c.get('subdomain'))));
 
 // Nearby page
 pages.get('/nearby', (c) => {
@@ -591,6 +594,7 @@ pages.get('/sitemap.xml', async (c) => {
     { url: '/trails/downtown-cleveland', priority: '0.7', changefreq: 'monthly' },
     { url: '/cleveland-beer-of-the-month', priority: '0.7', changefreq: 'weekly' },
     { url: '/nearby', priority: '0.7', changefreq: 'weekly' },
+    { url: '/glass-game', priority: '0.6', changefreq: 'daily' },
     { url: '/blog', priority: '0.6', changefreq: 'weekly' },
     { url: '/itinerary', priority: '0.6', changefreq: 'monthly' },
     { url: '/about', priority: '0.5', changefreq: 'monthly' },
