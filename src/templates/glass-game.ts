@@ -21,6 +21,7 @@ export function glassGamePage(subdomain?: SubdomainContext): string {
   <div class="gg">
     <p class="gg-label gg-day">Daily quiz</p>
     <h1>${barley}<span>Match the <em>glass</em></span>${barley}</h1>
+    <img class="gg-banner" src="/images/glass-game/shelf-v1.webp" width="1376" height="768" alt="Ten beer glasses on a wooden shelf, from a nonic pint to a Kwak glass in its wooden stand" decoding="async">
     <noscript>Turn on JavaScript to match ten glasses to their classic beer styles.</noscript>
     <template id="gg-art">${glasses.map(glassArt).join('')}</template>
     <section class="gg-card gg-round" aria-labelledby="gg-round" hidden>

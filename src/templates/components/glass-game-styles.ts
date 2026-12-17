@@ -49,6 +49,7 @@ export const glassGameStyles = `
 .gg button { font-family: inherit; }
 .gg figure, .gg p, .gg h2 { margin: 0; }
 .gg .gg-day { text-align: center; }
+.gg .gg-banner { display: block; width: 100%; max-width: 620px; height: auto; margin: 0 auto 1.1rem; border-radius: 10px; border: 1px solid rgba(0,0,0,.12); }
 .gg [hidden] { display: none !important; }
 .gg :focus-visible, .gg .btn:focus-visible { outline: 3px solid var(--bt-stout); outline-offset: 3px; box-shadow: none; }
 .gg-card, .gg button, .gg a { scroll-margin-block: 90px 14px; }
