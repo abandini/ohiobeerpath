@@ -17,9 +17,23 @@ describe('Match the glass', () => {
       expect(original.confidence).not.toBe('low');
       expect(original).toMatchObject({
         prototypeStyle: glass.prototypeStyle, reason: glass.reason,
-        rightStyles: glass.rightStyles, wrongStyles: glass.wrongStyles,
+        rightStyles: glass.rightStyles, wrongStyles: glass.wrongStyles, shape: glass.shape, clue: glass.clue,
+        wrongMatchSourceIds: glass.wrongStyles.map(style => glasses.find(g => g.prototypeStyle === style)!.id),
       });
-      expect(original.sources).toContainEqual(expect.objectContaining(glass.source));
+      expect(original.funFact).toBe('funFact' in glass ? glass.funFact : undefined);
+      expect(glass.reason).toMatch(/^[^.!?]+[.!?]$/);
+      expect(glass.reason.split(/\s+/).length).toBeLessThanOrEqual(25);
+      const sources = [glass.source, ...('additionalSource' in glass ? [glass.additionalSource] : [])];
+      expect(original.sources.slice(0, sources.length)).toEqual(sources);
+      for (const source of original.sources) {
+        expect(source.quote.trim()).not.toBe('');
+        expect(source.quote.split(/\s+/).length).toBeLessThan(15);
+        const url = new URL(source.url);
+        expect(url.protocol).toBe('https:');
+        if (url.hostname === 'www.beerandbrewing.com') expect(url.pathname).toMatch(/^\/dictionary\//);
+        else expect(['www.craftbeer.com', 'www.bjcp.org', 'www.spiegelau.com', 'www.trappistwestmalle.be',
+          'www.bosteelsbrewery.com', 'www.augustiner-braeu.de', 'patents.google.com']).toContain(url.hostname);
+      }
       expect([original.name, ...original.otherNames]).toContain(glass.name);
     }
   });
@@ -36,12 +50,27 @@ describe('Match the glass', () => {
     expect(order(day, 2)).not.toEqual(order(day, 1));
   });
 
-  it('offers four distinct choices with exactly one accepted style in every round', () => {
+  it('keeps all reviewed alternatives distinct from classic or ambiguous serves', () => {
+    for (const glass of glasses) {
+      const wrong = glass.wrongStyles.map(styleLabel);
+      expect(wrong.length).toBeGreaterThanOrEqual(3);
+      expect(new Set(wrong).size).toBe(wrong.length);
+      expect(glass.rightStyles).toContain(glass.prototypeStyle);
+      for (const style of glass.rightStyles) expect(wrong).not.toContain(styleLabel(style));
+      expect(wrong.join(' ')).not.toMatch(/tripel|kwak|blonde/i);
+      if (glass.id === 'nonic') expect(wrong).not.toContain('American IPA');
+      if (glass.id === 'flute' || glass.id === 'pilsner') {
+        expect(wrong.join(' ')).not.toMatch(/pilsner|kölsch|festbier|brut/i);
+      }
+    }
+  });
+
+  it('offers four distinct choices drawn only from each glass’s reviewed pool', () => {
     for (let i = 0; i < 60; i++) {
       const rounds = buildRounds(new Date(Date.parse(day) + i * 86_400_000).toISOString().slice(0, 10));
       expect(new Set(rounds.map(r => r.glass.id)).size).toBe(10);
       for (const { glass, choices } of rounds) {
-        const allowed = new Set<string>([...glasses.map(g => g.prototypeStyle), ...glass.wrongStyles]);
+        const allowed = new Set<string>([glass.prototypeStyle, ...glass.wrongStyles]);
         const right = new Set<string>(glass.rightStyles);
         expect(choices).toHaveLength(4);
         expect(new Set(choices.map(styleLabel)).size).toBe(4);

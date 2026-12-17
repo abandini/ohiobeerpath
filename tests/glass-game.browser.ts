@@ -75,7 +75,17 @@ async function play(browser: Browser, name: string, width: number, height: numbe
     await page.getByText(hit ? '✓ Correct!' : '× Not quite').waitFor();
     assert.ok(await page.getByRole('heading', { name: rules.styleLabel(glass.prototypeStyle) }).isVisible());
     assert.ok(await page.getByText(glass.reason).isVisible());
-    assert.equal(await page.getByRole('link', { name: glass.source.publisher }).getAttribute('href'), glass.source.url);
+    const fact = page.locator('#gg-fact');
+    assert.equal(await fact.isVisible(), 'funFact' in glass);
+    if ('funFact' in glass) {
+      assert.equal(await fact.textContent(), glass.funFact);
+      assert.ok(await fact.evaluate(el => parseFloat(getComputedStyle(el).fontSize) <
+        parseFloat(getComputedStyle(document.querySelector('#gg-reason')!).fontSize)));
+    }
+    const sources = [glass.source, ...('additionalSource' in glass ? [glass.additionalSource] : [])];
+    const links = page.locator('.gg-source a');
+    assert.deepEqual(await links.allTextContents(), sources.map(s => s.publisher));
+    assert.deepEqual(await links.evaluateAll(els => els.map(el => el.getAttribute('href'))), sources.map(s => s.url));
     const onward = page.getByRole('link', { name: 'Find a brewery near you' });
     assert.equal(await onward.getAttribute('href'), '/nearby');
     assert.ok(await page.locator('.gg-next:focus').isVisible());

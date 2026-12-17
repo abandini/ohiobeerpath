@@ -34,7 +34,7 @@ export function glassGamePage(subdomain?: SubdomainContext): string {
           <div class="gg-track" aria-hidden="true">${'<span></span>'.repeat(glasses.length)}</div>
         </div>
         <div class="gg-question">
-          <h2 id="gg-question">Which beer is this glass the classic serve for?</h2>
+          <h2 id="gg-question">Which beer is a classic match for this glass?</h2>
           <div class="gg-choices" role="group" aria-labelledby="gg-question">
             ${[...'ABCD'].map((letter, i) => `
               <button${i === 0 ? ' aria-describedby="gg-shape gg-clue"' : ''}><span aria-hidden="true">${letter}</span><span></span></button>`).join('')}
@@ -46,8 +46,9 @@ export function glassGamePage(subdomain?: SubdomainContext): string {
             <p class="gg-label"></p>
             <h2></h2>
             <p id="gg-reason"></p>
+            <p id="gg-fact" hidden></p>
           </div>
-          <p class="gg-source">Source · <a target="_blank" rel="noopener noreferrer"></a></p>
+          <p class="gg-source"></p>
           <button class="btn btn-warning gg-next" aria-describedby="gg-clue gg-answer">
             <span></span><span aria-hidden="true">→</span>
           </button>
@@ -157,8 +158,20 @@ export function glassGamePage(subdomain?: SubdomainContext): string {
       verdict.textContent = correct ? '✓ Correct!' : '× Not quite';
       get('#gg-answer h2').textContent = rules.styleLabel(glass.prototypeStyle);
       get('#gg-reason').textContent = glass.reason;
-      get('.gg-source a').href = glass.source.url;
-      get('.gg-source a').textContent = glass.source.publisher;
+      const fact = get('#gg-fact');
+      fact.textContent = glass.funFact || '';
+      fact.hidden = !glass.funFact;
+      const sources = get('.gg-source');
+      sources.textContent = glass.additionalSource ? 'Sources' : 'Source';
+      for (const source of [glass.source, glass.additionalSource]) {
+        if (!source) continue;
+        const link = document.createElement('a');
+        link.href = source.url;
+        link.textContent = source.publisher;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+        sources.append(' · ', link);
+      }
       get('.gg-next span').textContent = last ? 'See your score' : 'Next glass';
       get('.gg-question').hidden = true;
       get('.gg-feedback').hidden = false;

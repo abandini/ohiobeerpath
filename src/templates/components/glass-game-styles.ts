@@ -77,6 +77,7 @@ export const glassGameStyles = `
 .gg-wrong { color: var(--bt-brick); }
 .gg-feedback { line-height: 1.5; }
 .gg-feedback h2 { margin: 5px 0 12px; }
+.gg #gg-fact { margin-top: 8px; font-size: .9rem; color: var(--bt-muted); }
 .gg a { color: var(--bt-brick); text-decoration: underline; text-underline-offset: .18em; }
 .gg .gg-source { font-size: .83rem; color: var(--bt-muted); margin-top: 10px; }
 .gg .btn { display: inline-flex; align-items: center; gap: 8px; justify-content: center; border-radius: 6px; transition: none; min-height: 48px; }

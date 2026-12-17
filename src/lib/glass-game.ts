@@ -38,12 +38,10 @@ export function glassGameRules(glasses: readonly Glass[]) {
         },
       };
 
-      const styles = glasses.map(g => g.prototypeStyle);
+      // Other rounds' answers can also be classic serves here. Only draw reviewed alternatives.
       return deck.shuffle(glasses).map(glass => {
-        const valid = new Set<string>(glass.rightStyles);
-        const candidates = new Set<string>([...styles, ...glass.wrongStyles]);
-        const wrong = [...candidates].filter(style => !valid.has(style) && !/tripel/i.test(style));
-        return { glass, choices: deck.shuffle([glass.prototypeStyle, ...deck.shuffle(wrong).slice(0, 3)]) };
+        const wrong = deck.shuffle<string>(glass.wrongStyles).slice(0, 3);
+        return { glass, choices: deck.shuffle([glass.prototypeStyle, ...wrong]) };
       });
     },
 

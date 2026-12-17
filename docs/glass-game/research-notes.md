@@ -1,5 +1,7 @@
 # Which glass would you expect at the bar?
 
+For the current quiz, see the [Round 2 evidence and answer review](round2/reconciliation.md). The notes below record Round 1. The ten playable entries in `glassware.json` now separate active sources from superseded citations and list the reviewed alternatives for each glass.
+
 ## First round
 
 Ask for the classic serve. [Cicerone](https://www.cicerone.org/sites/default/files/resources/Perfect_Pour_at_Home.pdf#page=1) explains that “Tradition ties certain glasses to specific styles of beer.” Include each clue to narrow the choice. See `glassware.json` for quotations.

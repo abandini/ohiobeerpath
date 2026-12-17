@@ -85,16 +85,47 @@
       "Irish red ale"
     ],
     "wrongStyles": [
-      "Hefeweizen"
+      "Hefeweizen",
+      "Festbier",
+      "Bière brut",
+      "Belgian dubbel"
     ],
-    "wrongMatchContext": "Bavarian vase service with room for 500 mL plus foam",
-    "wrongMatchSourceId": "weizen",
-    "reason": "The bump helps keep the rim from chipping when the bartender picks up several pints.",
+    "reason": "English bitter’s modest strength makes it a natural fit for a full pint and a long pub chat.",
     "difficulty": 1,
     "confidence": "high",
     "contested": false,
     "prototypeStyle": "English bitter",
     "sources": [
+      {
+        "publisher": "Brewers Association / CraftBeer.com",
+        "url": "https://www.craftbeer.com/styles/english-style-bitter",
+        "quote": "a very sessionable, lower-alcohol, malt-driven style"
+      },
+      {
+        "publisher": "US Patent 1,107,700",
+        "url": "https://patents.google.com/patent/US1107700A/en",
+        "quote": "the rim is protected against chipping"
+      },
+      {
+        "publisher": "Brewers Association / CraftBeer.com",
+        "url": "https://www.craftbeer.com/styles/english-style-bitter",
+        "quote": "Nonic Pint"
+      },
+      {
+        "publisher": "Brewers Association / CraftBeer.com",
+        "url": "https://www.craftbeer.com/wp-content/uploads/CB_Food_Course/resources/GlasswareChart.pdf#page=1",
+        "quote": "most often corresponds to the alcoholic strength"
+      }
+    ],
+    "clue": "English pub pint",
+    "funFact": "The bump helps keep rims from chipping when a bartender carries several glasses in one hand.",
+    "wrongMatchSourceIds": [
+      "weizen",
+      "mass",
+      "flute",
+      "goblet"
+    ],
+    "replacedSources": [
       {
         "url": "https://zythophile.wordpress.com/2015/03/28/more-notes-towards-a-history-of-the-beer-mug/",
         "quote": "Nonik tumbler, a slightly conical beaker with a bulge",
@@ -113,11 +144,6 @@
       {
         "url": "https://www.craftbeer.com/styles/english-style-bitter",
         "quote": "English-Style Bitter",
-        "publisher": "Brewers Association / CraftBeer.com"
-      },
-      {
-        "url": "https://www.craftbeer.com/styles/english-style-bitter",
-        "quote": "Nonic Pint",
         "publisher": "Brewers Association / CraftBeer.com"
       },
       {
@@ -320,23 +346,53 @@
     ],
     "origin": "Bavarian Oktoberfest service",
     "shape": "A big glass mug has a thick handle and dimples in the sides.",
-    "typicalCapacity": "1 L of beer plus foam space",
+    "typicalCapacity": "1 L of beer at Oktoberfest",
     "rightStyles": [
       "Festbier",
       "Märzen",
       "Helles"
     ],
     "wrongStyles": [
-      "American barleywine"
+      "American barleywine",
+      "Kölsch",
+      "Belgian dubbel",
+      "Bière brut"
     ],
-    "wrongMatchContext": "The CraftBeer.com recommendation for American barleywine",
-    "wrongMatchSourceId": "snifter",
-    "reason": "The extra space above the litre line gives festival lager room for a proper head.",
+    "reason": "The sturdy handle makes it easy to raise a whole litre of golden Festbier for an Oktoberfest toast.",
     "difficulty": 1,
     "confidence": "high",
     "contested": false,
     "prototypeStyle": "Festbier",
     "sources": [
+      {
+        "publisher": "The Oxford Companion to Beer",
+        "url": "https://www.beerandbrewing.com/dictionary/VHA17nAmIu",
+        "quote": "Beer is served in the iconic 1-l glasses"
+      },
+      {
+        "publisher": "BJCP",
+        "url": "https://www.bjcp.org/style/2021/4/4B/festbier/",
+        "quote": "This style represents the modern German beer served at Oktoberfest"
+      },
+      {
+        "publisher": "Augustiner-Bräu",
+        "url": "https://www.augustiner-braeu.de/en/our-beers/",
+        "quote": "Ideally served in a Maßkrug or in a Willi mug."
+      },
+      {
+        "publisher": "The Oxford Companion to Beer",
+        "url": "https://www.beerandbrewing.com/dictionary/ERoycJ0Zj2",
+        "quote": "Mugs are heavy and sturdy glasses with a handle."
+      }
+    ],
+    "clue": "A litre at Oktoberfest",
+    "wrongMatchSourceIds": [
+      "snifter",
+      "stange",
+      "goblet",
+      "flute"
+    ],
+    "replacedSources": [
       {
         "url": "https://www.wineenthusiast.com/culture/beer/beer-glasses-guide/",
         "quote": "thick-handled, dimpled mug",
@@ -535,16 +591,43 @@
       "Altbier"
     ],
     "wrongStyles": [
-      "Festbier"
+      "Festbier",
+      "American barleywine",
+      "Belgian dubbel",
+      "Hefeweizen",
+      "Bière brut"
     ],
-    "wrongMatchContext": "A full litre at Oktoberfest with room for foam",
-    "wrongMatchSourceId": "mass",
-    "reason": "The small glasses make it easy to bring you a fresh Kölsch with each round.",
+    "reason": "Cologne’s slim 200 mL glasses let you finish your Kölsch while it’s fresh, just in time for the next round.",
     "difficulty": 2,
     "confidence": "high",
     "contested": false,
     "prototypeStyle": "Kölsch",
     "sources": [
+      {
+        "publisher": "The Oxford Companion to Beer",
+        "url": "https://www.beerandbrewing.com/dictionary/M7s1M6ZdST",
+        "quote": "As each glass is only 0.2 liters"
+      },
+      {
+        "publisher": "The Oxford Companion to Beer",
+        "url": "https://www.beerandbrewing.com/dictionary/M7s1M6ZdST",
+        "quote": "to keep fresh beer on the tables"
+      },
+      {
+        "publisher": "BJCP",
+        "url": "https://www.bjcp.org/style/2021/5/5B/kolsch/",
+        "quote": "Served in Köln in a tall, narrow 20cl glass called a Stange."
+      }
+    ],
+    "clue": "A round in Cologne",
+    "wrongMatchSourceIds": [
+      "mass",
+      "snifter",
+      "goblet",
+      "weizen",
+      "flute"
+    ],
+    "replacedSources": [
       {
         "url": "https://allaboutbeer.com/article/cologne-dusseldorf-kolsch-altbiers/",
         "quote": "20-centiliter stange (a tall, narrow, straight-sided glass)",
@@ -590,23 +673,43 @@
       "Pokal (stemmed variant)"
     ],
     "origin": "German lager service",
-    "shape": "A tall, slim cone widens toward the rim and may stand on a small stem.",
+    "shape": "A tall, slim cone widens toward the rim.",
     "typicalCapacity": "360 mL example",
     "rightStyles": [
       "German pilsner",
       "Bohemian pilsner"
     ],
     "wrongStyles": [
-      "American barleywine"
+      "American barleywine",
+      "English bitter",
+      "Belgian dubbel",
+      "American IPA"
     ],
-    "wrongMatchContext": "The CraftBeer.com recommendation for American barleywine",
-    "wrongMatchSourceId": "snifter",
-    "reason": "The narrow glass props up a crown of foam above the rim.",
+    "reason": "The slim taper shows off German pilsner’s bright gold colour and helps its crown of foam last.",
     "difficulty": 1,
     "confidence": "high",
     "contested": false,
     "prototypeStyle": "German pilsner",
     "sources": [
+      {
+        "publisher": "Spiegelau",
+        "url": "https://www.spiegelau.com/en-int/spiegelau-beer-classics-pilsner/4991680",
+        "quote": "The narrow silhouette also supports foam retention"
+      },
+      {
+        "publisher": "Spiegelau",
+        "url": "https://www.spiegelau.com/en-int/spiegelau-beer-classics-pilsner/4991680",
+        "quote": "slim, elongated shape specifically designed for German-style pilsners."
+      }
+    ],
+    "clue": "Tall, tapered flute",
+    "wrongMatchSourceIds": [
+      "snifter",
+      "nonic",
+      "goblet",
+      "ipa"
+    ],
+    "replacedSources": [
       {
         "url": "https://www.craftbeer.com/wp-content/uploads/CB_Food_Course/resources/GlasswareChart.pdf#page=1",
         "quote": "Pilsener Flute",
@@ -679,16 +782,36 @@
       "Dunkelweizen"
     ],
     "wrongStyles": [
-      "American barleywine"
+      "American barleywine",
+      "English bitter",
+      "Belgian dubbel",
+      "American IPA"
     ],
-    "wrongMatchContext": "The CraftBeer.com recommendation for American barleywine",
-    "wrongMatchSourceId": "snifter",
-    "reason": "A half-litre of wheat beer gets room for its towering foam cap.",
+    "reason": "Hefeweizen’s foamy head fills the wide top, where you can catch a whiff of banana and clove.",
     "difficulty": 1,
     "confidence": "high",
     "contested": false,
     "prototypeStyle": "Hefeweizen",
     "sources": [
+      {
+        "publisher": "Spiegelau",
+        "url": "https://www.spiegelau.com/en-int/spiegelau-beer-classics-wheat-beer-glass/4991685",
+        "quote": "the wide upper section helps release characteristic aromas such as banana, clove, and spice"
+      },
+      {
+        "publisher": "Brewers Association / CraftBeer.com",
+        "url": "https://www.craftbeer.com/styles/german-style-hefeweizen",
+        "quote": "corrals its large, persistent foam cap"
+      }
+    ],
+    "clue": "Bavarian half-litre",
+    "wrongMatchSourceIds": [
+      "snifter",
+      "nonic",
+      "goblet",
+      "ipa"
+    ],
+    "replacedSources": [
       {
         "url": "https://www.craftbeer.com/styles/german-style-hefeweizen",
         "quote": "German-Style Hefeweizen",
@@ -697,11 +820,6 @@
       {
         "url": "https://www.craftbeer.com/styles/german-style-hefeweizen",
         "quote": "weizen vase, a large curvaceous glass",
-        "publisher": "Brewers Association / CraftBeer.com"
-      },
-      {
-        "url": "https://www.craftbeer.com/styles/german-style-hefeweizen",
-        "quote": "corrals its large, persistent foam cap",
         "publisher": "Brewers Association / CraftBeer.com"
       },
       {
@@ -831,34 +949,57 @@
       "English old ale"
     ],
     "wrongStyles": [
-      "Festbier"
+      "Festbier",
+      "Kölsch",
+      "German pilsner",
+      "Hefeweizen",
+      "English bitter"
     ],
-    "wrongMatchContext": "A full litre at Oktoberfest with room for foam",
-    "wrongMatchSourceId": "mass",
-    "reason": "Cup the bowl in your hands and the beer gently warms as you sip.",
+    "reason": "The bowl narrows at the rim to gather American barleywine’s caramel and toffee aromas right under your nose.",
     "difficulty": 2,
     "confidence": "high",
     "contested": false,
     "prototypeStyle": "American barleywine",
     "sources": [
       {
+        "publisher": "Brewers Association / CraftBeer.com",
+        "url": "https://www.craftbeer.com/styles/american-barley-wine",
+        "quote": "A caramel and/or toffee aroma and flavor"
+      },
+      {
+        "publisher": "Brewers Association glassware chart",
+        "url": "https://www.craftbeer.com/wp-content/uploads/CB_Food_Course/resources/GlasswareChart.pdf#page=1",
+        "quote": "collects aromas when coupled with a tapered top half"
+      },
+      {
+        "publisher": "Brewers Association / CraftBeer.com",
+        "url": "https://www.craftbeer.com/styles/american-barley-wine",
+        "quote": "Snifter"
+      },
+      {
+        "publisher": "Brewers Association glassware chart",
+        "url": "https://www.craftbeer.com/wp-content/uploads/CB_Food_Course/resources/GlasswareChart.pdf#page=1",
+        "quote": "in the hand to warm the beer"
+      }
+    ],
+    "clue": "A warming sip",
+    "funFact": "Cup the bowl in your hands to warm the beer as you sip.",
+    "wrongMatchSourceIds": [
+      "mass",
+      "stange",
+      "pilsner",
+      "weizen",
+      "nonic"
+    ],
+    "replacedSources": [
+      {
         "url": "https://www.gloucestershire.camra.org.uk/WP25/Tippler/The_Tippler_Spring_25.pdf#page=56",
         "quote": "Short stem with a wide bowl and narrow opening",
         "publisher": "Gloucestershire CAMRA / The Tippler"
       },
       {
-        "url": "https://www.craftbeer.com/wp-content/uploads/CB_Food_Course/resources/GlasswareChart.pdf#page=1",
-        "quote": "cupping the glass in the hand to warm the beer",
-        "publisher": "Brewers Association / CraftBeer.com"
-      },
-      {
         "url": "https://www.craftbeer.com/styles/american-barley-wine",
         "quote": "American Barley Wine",
-        "publisher": "Brewers Association / CraftBeer.com"
-      },
-      {
-        "url": "https://www.craftbeer.com/styles/american-barley-wine",
-        "quote": "Snifter",
         "publisher": "Brewers Association / CraftBeer.com"
       },
       {
@@ -892,22 +1033,53 @@
     ],
     "origin": "Belgian abbey and Trappist service",
     "shape": "A broad open bowl rests on a substantial stem and foot.",
-    "typicalCapacity": "33 cL typical serve",
+    "typicalCapacity": "25 cL and 33 cL Westmalle examples",
     "rightStyles": [
       "Belgian dubbel",
       "Belgian quadrupel"
     ],
     "wrongStyles": [
-      "Kölsch"
+      "Kölsch",
+      "Festbier",
+      "English bitter",
+      "Hefeweizen"
     ],
-    "wrongMatchContext": "Cologne pub service in a straight 200 mL glass",
-    "wrongMatchSourceId": "stange",
-    "reason": "A roomy bowl leaves space for a big head on an abbey ale.",
+    "reason": "The broad bowl gives Westmalle Dubbel’s creamy head room to spread from rim to rim.",
     "difficulty": 1,
     "confidence": "high",
     "contested": false,
     "prototypeStyle": "Belgian dubbel",
     "sources": [
+      {
+        "publisher": "Trappist Westmalle",
+        "url": "https://www.trappistwestmalle.be/en/trappist-beer/westmalle-dubbel/",
+        "quote": "a creamy thick head of foam"
+      },
+      {
+        "publisher": "Westmalle glassware",
+        "url": "https://www.trappistwestmalle.be/en/product/westmalle-glass-25-cl/",
+        "quote": "3 beautiful glasses of Dubbel or Tripel"
+      },
+      {
+        "publisher": "Trappist Westmalle",
+        "url": "https://www.trappistwestmalle.be/en/product/westmalle-glass-33-cl-kopie-2/",
+        "quote": "classic 33 cl chalice glass"
+      },
+      {
+        "publisher": "The Oxford Companion to Beer",
+        "url": "https://www.beerandbrewing.com/dictionary/ERoycJ0Zj2",
+        "quote": "Belgian Trappist and abbey ales are often served in chalices."
+      }
+    ],
+    "clue": "Westmalle abbey",
+    "funFact": "One 75 cL bottle of Dubbel fills three of Westmalle’s 25 cL goblets.",
+    "wrongMatchSourceIds": [
+      "stange",
+      "mass",
+      "nonic",
+      "weizen"
+    ],
+    "replacedSources": [
       {
         "url": "https://belgianbeerglassmuseum.org/explainers/glass-styles/",
         "quote": "broad bowl with a substantial stem and foot",
@@ -1106,16 +1278,43 @@
       "Imperial IPA"
     ],
     "wrongStyles": [
-      "Kölsch"
+      "Kölsch",
+      "Festbier",
+      "English bitter",
+      "Hefeweizen",
+      "Belgian dubbel"
     ],
-    "wrongMatchContext": "Cologne pub service in a straight 200 mL glass",
-    "wrongMatchSourceId": "stange",
-    "reason": "The ridges stir up the beer while the narrow profile steers hop aromas to your nose.",
+    "reason": "The tall glass concentrates American IPA’s hop aromas at the rim, so you can smell the citrus before you sip.",
     "difficulty": 2,
     "confidence": "high",
     "contested": false,
     "prototypeStyle": "American IPA",
     "sources": [
+      {
+        "publisher": "Spiegelau",
+        "url": "https://www.spiegelau.com/en-int/collections/beer-classics",
+        "quote": "Concentrates aromas and directs the beer precisely onto the palate."
+      },
+      {
+        "publisher": "Brewers Association / CraftBeer.com",
+        "url": "https://www.craftbeer.com/styles/american-india-pale-ale",
+        "quote": "floral, fruity, citrus-like, piney or resinous American-variety hop character"
+      },
+      {
+        "publisher": "Spiegelau",
+        "url": "https://www.spiegelau.com/en-int/collections/beer-classics",
+        "quote": "Supports the structured development of hop-forward aromas."
+      }
+    ],
+    "clue": "Spiegelau’s ridged base",
+    "wrongMatchSourceIds": [
+      "stange",
+      "mass",
+      "nonic",
+      "weizen",
+      "goblet"
+    ],
+    "replacedSources": [
       {
         "url": "https://www.craftbrewingbusiness.com/news/sierra-nevada-dogfish-head-help-engineer-ultimate-ipa-glass/",
         "quote": "German glass experts",
@@ -1327,24 +1526,47 @@
     "otherNames": [
       "Champagne-style flute"
     ],
-    "origin": "Belgian fruit beer service",
+    "origin": "Belgian sparkling beer service (DeuS)",
     "shape": "A tall, slender bowl rises from a stem above a round foot.",
-    "typicalCapacity": "33 cL Kriek example",
+    "typicalCapacity": "Varies by flute",
     "rightStyles": [
       "Bière brut",
       "Kriek"
     ],
     "wrongStyles": [
-      "Festbier"
+      "English bitter",
+      "American barleywine",
+      "American IPA"
     ],
-    "wrongMatchContext": "A full litre at Oktoberfest with room for foam",
-    "wrongMatchSourceId": "mass",
-    "reason": "Watch the bubbles travel all the way up that long, narrow glass.",
+    "reason": "As the foam fades on a bière brut like DeuS, the flute’s narrow mouth keeps its aromas close to your nose.",
     "difficulty": 3,
     "confidence": "high",
     "contested": false,
     "prototypeStyle": "Bière brut",
     "sources": [
+      {
+        "publisher": "Bosteels Brewery",
+        "url": "https://www.bosteelsbrewery.com/deus",
+        "quote": "the mouth of the glass will hold the complex aromas"
+      },
+      {
+        "publisher": "Bosteels Brewery",
+        "url": "https://www.bosteelsbrewery.com/deus",
+        "quote": "Serve in a classic flute glass."
+      },
+      {
+        "publisher": "Bosteels Brewery",
+        "url": "https://www.bosteelsbrewery.com/deus",
+        "quote": "DeuS is an innovative brut beer"
+      }
+    ],
+    "clue": "Champagne shape",
+    "wrongMatchSourceIds": [
+      "nonic",
+      "snifter",
+      "ipa"
+    ],
+    "replacedSources": [
       {
         "url": "https://belgianbeerglassmuseum.org/glasses/bbg131/",
         "quote": "33cl",
@@ -1412,16 +1634,44 @@
       "Belgian blonde (Kwak Blonde)"
     ],
     "wrongStyles": [
-      "Kölsch"
+      "Kölsch",
+      "Festbier",
+      "German pilsner",
+      "Hefeweizen",
+      "English bitter"
     ],
-    "wrongMatchContext": "Cologne pub service in a straight 200 mL glass",
-    "wrongMatchSourceId": "stange",
-    "reason": "The wooden stand does the job of a foot so the round bottom can sit upright.",
+    "reason": "The long neck leaves room for Kwak Amber’s velvety head to settle as you pour into the bulb below.",
     "difficulty": 3,
-    "confidence": "medium",
+    "confidence": "high",
     "contested": false,
     "prototypeStyle": "Belgian strong amber ale (Kwak Amber)",
     "sources": [
+      {
+        "publisher": "Bosteels Brewery",
+        "url": "https://www.bosteelsbrewery.com/kwak",
+        "quote": "the head will settle about 4 cm from the upper edge"
+      },
+      {
+        "publisher": "The Oxford Companion to Beer",
+        "url": "https://www.beerandbrewing.com/dictionary/VCaIsCCfNI",
+        "quote": "the bulbous end of the glass resting on the base of the stand"
+      },
+      {
+        "publisher": "Bosteels Brewery",
+        "url": "https://www.bosteelsbrewery.com/kwak",
+        "quote": "a full and velvety head"
+      }
+    ],
+    "clue": "Wooden stand",
+    "funFact": "The wooden stand keeps the round-bottomed glass upright between sips.",
+    "wrongMatchSourceIds": [
+      "stange",
+      "mass",
+      "pilsner",
+      "weizen",
+      "nonic"
+    ],
+    "replacedSources": [
       {
         "url": "https://www.beerandbrewing.com/dictionary/s5Tg2DRcVp",
         "quote": "stemless coachman’s glass",
