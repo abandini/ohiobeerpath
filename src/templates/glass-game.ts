@@ -4,7 +4,22 @@ import type { SubdomainContext } from '../types';
 import { glassArt } from './components/glass-art';
 import { glassGameStyles } from './components/glass-game-styles';
 import { layout } from './layout';
-import { jsonLd } from './utils';
+import { escapeHtml, jsonLd } from './utils';
+
+const title = 'Match the glass';
+const description = 'This daily quiz pairs ten beer glasses with classic styles and explains why each match works.';
+const question = 'Which beer is a classic match for this glass?';
+const imageAlt = 'Ten beer glasses on a wooden shelf, from a nonic pint to a coachman’s glass in its wooden stand';
+const { styleLabel } = glassGameRules(glasses);
+const guide = glasses.map(({ name, prototypeStyle, shape, reason }) => ({
+  name,
+  style: styleLabel(prototypeStyle),
+  shape,
+  // Omit named examples in the guide without changing the game's sourced feedback.
+  reason: reason.replace('Westmalle Dubbel’s', 'the beer’s')
+    .replace(' like DeuS', '')
+    .replace('Kwak Amber’s', 'the beer’s'),
+}));
 
 const barley = `
   <svg viewBox="0 0 85 34" aria-hidden="true" fill="currentColor">
@@ -16,12 +31,14 @@ const barley = `
   </svg>`;
 
 export function glassGamePage(subdomain?: SubdomainContext): string {
+  const baseUrl = subdomain?.baseUrl || 'https://brewerytrip.com';
+  const url = baseUrl + '/glass-game';
   const content = String.raw`
   <style>${glassGameStyles}</style>
   <div class="gg">
     <p class="gg-label gg-day">Daily quiz</p>
     <h1>${barley}<span>Match the <em>glass</em></span>${barley}</h1>
-    <img class="gg-banner" src="/images/glass-game/shelf-v1.webp" width="1376" height="768" alt="Ten beer glasses on a wooden shelf, from a nonic pint to a Kwak glass in its wooden stand" decoding="async">
+    <img class="gg-banner" src="/images/glass-game/shelf-v1.webp" width="1376" height="768" alt="${imageAlt}" decoding="async">
     <noscript>Turn on JavaScript to match ten glasses to their classic beer styles.</noscript>
     <template id="gg-art">${glasses.map(glassArt).join('')}</template>
     <section class="gg-card gg-round" aria-labelledby="gg-round" hidden>
@@ -35,7 +52,7 @@ export function glassGamePage(subdomain?: SubdomainContext): string {
           <div class="gg-track" aria-hidden="true">${'<span></span>'.repeat(glasses.length)}</div>
         </div>
         <div class="gg-question">
-          <h2 id="gg-question">Which beer is a classic match for this glass?</h2>
+          <h2 id="gg-question">${question}</h2>
           <div class="gg-choices" role="group" aria-labelledby="gg-question">
             ${[...'ABCD'].map((letter, i) => `
               <button${i === 0 ? ' aria-describedby="gg-shape gg-clue"' : ''}><span aria-hidden="true">${letter}</span><span></span></button>`).join('')}
@@ -74,6 +91,19 @@ export function glassGamePage(subdomain?: SubdomainContext): string {
       <span aria-hidden="true">✦</span>
       <span>Streak <strong id="gg-streak"></strong></span>
     </div>
+    <details class="gg-guide">
+      <summary>Stuck? Read the guide to all ten glasses</summary>
+      <h2>The ten glasses and what goes in them</h2>
+      <p>${description}</p>
+      <div class="gg-pairings">
+        ${guide.map(({ name, style, shape, reason }) => `
+          <section>
+            <h3>${escapeHtml(name)}</h3>
+            <p><strong>${escapeHtml(style)}</strong></p>
+            <p>${escapeHtml(shape)} ${escapeHtml(reason)}</p>
+          </section>`).join('')}
+      </div>
+    </details>
   </div>
   <script type="module">
     const glasses = ${jsonLd(glasses)};
@@ -236,9 +266,35 @@ export function glassGamePage(subdomain?: SubdomainContext): string {
     question();
   </script>`;
 
-  return layout('Match the glass', content, {
-    description: 'Match ten illustrated glasses to their classic beer styles. Play the daily quiz, learn about each glass and share your score.',
-    url: (subdomain?.baseUrl || 'https://brewerytrip.com') + '/glass-game',
+  return layout(title, content, {
+    description,
+    url,
     subdomain,
+    image: 'https://brewerytrip.com/images/glass-game/share-v1.jpg',
+    imageAlt,
+    extraJsonLd: [
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Quiz',
+        name: title,
+        description,
+        url,
+        about: 'Beer glasses and classic beer styles',
+        hasPart: guide.map(({ name, style, shape, reason }) => ({
+          '@type': 'Question',
+          name,
+          text: `${shape} ${question}`,
+          acceptedAnswer: { '@type': 'Answer', name: style, text: `${style}. ${reason}` },
+        })),
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: baseUrl + '/' },
+          { '@type': 'ListItem', position: 2, name: title, item: url },
+        ],
+      },
+    ],
   });
 }

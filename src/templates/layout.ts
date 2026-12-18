@@ -19,6 +19,8 @@ export const OUTBOUND_CLICK_JS = `<script>if(!window.__btOC){window.__btOC=1;doc
 interface LayoutOptions {
   description?: string;
   image?: string;
+  imageAlt?: string;
+  extraJsonLd?: Record<string, unknown>[];
   url?: string;
   subdomain?: SubdomainContext;
   extraCss?: string[];
@@ -137,7 +139,8 @@ export function layout(title: string, content: string, options: LayoutOptions = 
   <meta property="og:description" content="${metaDescription}">
   <meta property="og:image" content="${image}">
   <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
+  <meta property="og:image:height" content="630">${options.imageAlt ? `
+  <meta property="og:image:alt" content="${escapeAttr(options.imageAlt)}">` : ''}
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
@@ -147,7 +150,8 @@ export function layout(title: string, content: string, options: LayoutOptions = 
   <meta name="twitter:image" content="${image}">
 
   <!-- Schema.org WebSite Structured Data -->
-  <script type="application/ld+json">${websiteJsonLd}</script>
+  <script type="application/ld+json">${websiteJsonLd}</script>${(options.extraJsonLd || []).map(data => `
+  <script type="application/ld+json">${jsonLd(data)}</script>`).join('')}
 
   <!-- Self-hosted fonts (OFL): Fraunces (headings) + Work Sans (body); @font-face lives in theme-2026-11.css -->
   <link rel="preload" href="/assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>

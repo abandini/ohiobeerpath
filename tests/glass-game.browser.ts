@@ -37,6 +37,9 @@ async function play(browser: Browser, name: string, width: number, height: numbe
   assert.equal((await page.locator('.navbar-brand').innerText()).trim(), 'Brewery Trip');
   assert.equal(await page.locator('script[src*="adsbygoogle"]').count(), 0);
   assert.equal(await page.locator('footer a[href="/glass-game"]').count(), 1);
+  const guide = page.locator('.gg-guide');
+  assert.equal(await guide.evaluate(el => el.hasAttribute('open')), false);
+  assert.equal(await guide.locator('h3').count(), 10);
   await page.evaluate(() => document.fonts.ready);
   const capture = async (state: string) => {
     if (process.env.GLASS_SCREENSHOTS && !blocked) {
@@ -74,7 +77,7 @@ async function play(browser: Browser, name: string, width: number, height: numbe
     await key('Enter');
     await page.getByText(hit ? '✓ Correct!' : '× Not quite').waitFor();
     assert.ok(await page.getByRole('heading', { name: rules.styleLabel(glass.prototypeStyle) }).isVisible());
-    assert.ok(await page.getByText(glass.reason).isVisible());
+    assert.ok(await page.locator('.gg-feedback').getByText(glass.reason).isVisible());
     const fact = page.locator('#gg-fact');
     assert.equal(await fact.isVisible(), 'funFact' in glass);
     if ('funFact' in glass) {
@@ -101,7 +104,7 @@ async function play(browser: Browser, name: string, width: number, height: numbe
     await key('Enter');
   }
   await page.getByText('Taproom Expert').waitFor();
-  assert.equal(await page.getByRole('img').count(), 10);
+  assert.equal(await page.locator('.gg-shelf').getByRole('img').count(), 10);
   assert.equal(new Set(await page.locator('.gg-shelf clipPath path').evaluateAll(paths => paths.map(p => p.getAttribute('d')))).size, 10);
   await fits();
   await capture('results');

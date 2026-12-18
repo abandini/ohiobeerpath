@@ -594,7 +594,7 @@ pages.get('/sitemap.xml', async (c) => {
     { url: '/trails/downtown-cleveland', priority: '0.7', changefreq: 'monthly' },
     { url: '/cleveland-beer-of-the-month', priority: '0.7', changefreq: 'weekly' },
     { url: '/nearby', priority: '0.7', changefreq: 'weekly' },
-    { url: '/glass-game', priority: '0.6', changefreq: 'daily' },
+    { url: '/glass-game', priority: '0.6', changefreq: 'daily', lastmod: '2026-12-18' },
     { url: '/blog', priority: '0.6', changefreq: 'weekly' },
     { url: '/itinerary', priority: '0.6', changefreq: 'monthly' },
     { url: '/about', priority: '0.5', changefreq: 'monthly' },
@@ -610,7 +610,7 @@ pages.get('/sitemap.xml', async (c) => {
   for (const page of staticPages) {
     xml += `  <url>
     <loc>${baseUrl}${page.url}</loc>
-    <lastmod>${today}</lastmod>
+    <lastmod>${page.lastmod ?? today}</lastmod>
     <changefreq>${page.changefreq}</changefreq>
     <priority>${page.priority}</priority>
   </url>

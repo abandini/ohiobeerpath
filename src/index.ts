@@ -269,6 +269,7 @@ ${coverage}
 - Curated trails: ${baseUrl}/trails
 ${roadLines}- Events: ${baseUrl}/events
 - Guides: ${baseUrl}/blog
+- Match the glass: ${baseUrl}/glass-game (A daily quiz matching ten glasses to classic beer styles, with a short guide to why each pairing works.)
 - About: ${baseUrl}/about
 
 ## Machine-readable
@@ -348,7 +349,7 @@ app.get('/sitemap.xml', async (c) => {
       ...availableRoads().map((r) => ({ url: `/roads/${r.config.slug}`, priority: '0.7', changefreq: 'monthly', lastmod: r.checkedTo })),
     ] : []),
     { url: '/nearby', priority: '0.7', changefreq: 'weekly', lastmod: latest },
-    { url: '/glass-game', priority: '0.6', changefreq: 'daily', lastmod: '' },
+    { url: '/glass-game', priority: '0.6', changefreq: 'daily', lastmod: '2026-12-18' },
     { url: '/blog', priority: '0.6', changefreq: 'weekly', lastmod: '' },
     { url: '/itinerary', priority: '0.6', changefreq: 'monthly', lastmod: '' },
     { url: '/about', priority: '0.5', changefreq: 'monthly', lastmod: '' },

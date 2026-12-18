@@ -91,6 +91,24 @@ export const glassGameStyles = `
 }
 .gg-book strong { margin-left: .25em; color: var(--bt-ink); }
 .gg-book span:nth-child(2) { color: var(--bt-malt-dk); }
+.gg-guide {
+  margin-top: 24px; padding: 0 clamp(16px, 4vw, 36px);
+  background: var(--bt-foam); border: 1px solid var(--bt-line); border-radius: 7px;
+}
+.gg-guide summary {
+  padding: 16px 0; color: var(--bt-brick); font-weight: 650; cursor: pointer;
+  scroll-margin-block: 90px; text-wrap: balance;
+}
+.gg-guide summary:hover { color: var(--bt-stout); }
+.gg-guide h2 { margin: 10px 0; }
+.gg-pairings {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 22px 36px; padding: 24px 0 30px;
+}
+.gg-pairings section { border-top: 1px solid var(--bt-line); padding-top: 16px; }
+.gg-pairings h3 { font-size: 1.35rem; margin: 0 0 4px; }
+.gg-pairings strong { color: var(--bt-hop-dk); }
+.gg-pairings p + p { margin-top: 6px; }
 .gg-results { padding: 34px; text-align: center; }
 .gg-results h2 { margin: 8px 0; font-size: clamp(2rem, 5vw, 3rem); }
 .gg-score { font: 700 3rem/1 var(--font-heading); color: var(--bt-brick); }
